@@ -1,22 +1,3 @@
-2026-10-30T19:34:43 https://www.scworld.com/news/drupal-commerce-core-access-bypass-flaw-exploited-in-attacks
-2026-10-30T19:37:12 https://www.theregister.com/security/2026/10/30/crim-spent-7k-on-ai-services-in-extortion-attacks-then-left-evidence-for-all-to-see/5306754
-2026-10-30T19:56:14 https://www.scworld.com/perspective/identifying-election-domain-threats-before-they-become-attacks
-2026-10-30T20:25:14 https://securityaffairs.com/202133/security/u-s-cisa-adds-gitlab-and-cisco-flaws-to-its-known-exploited-vulnerabilities-catalog.html
-2026-10-30T20:38:46 https://www.wired.com/story/trojan-malware-targets-thousands-of-anthropic-claude-developer-systems
-2026-10-30T20:45:00 https://therecord.media/doj-raises-privacy-concerns-over-character-ai-sale
-2026-10-30T21:00:00 https://www.scworld.com/podcast-segment/15326-mrfoofoo-binance-polymarket-silent-train-robosurance-privacy-and-josh-marpet-swn-629
-2026-10-30T21:04:36 https://www.schneier.com/blog/archives/2026/10/friday-squid-blogging-bigfin-squid-off-california-coast.html
-2026-10-30T21:22:59 https://securityaffairs.com/202149/malware/yoba-malware-hides-a-crypto-miner-behind-legitimate-openai-and-anthropic-binaries.html
-2026-10-30T21:30:00 https://cyberscoop.com/china-vapor-panda-agentic-ai-artex-campaign-crowdstrike
-2026-10-30T21:48:53 https://techcrunch.com/2026/10/30/applebees-exposed-customers-personal-data-after-leaving-database-password-in-app
-2026-10-30T23:20:06 https://www.scworld.com/brief/fake-cryptocurrency-trading-app-steals-funds-from-solana-wallets
-2026-10-30T23:23:16 https://www.scworld.com/brief/moldova-investigates-massive-cyberattack-on-national-identity-infrastructure
-2026-10-30T23:23:36 https://www.scworld.com/brief/organizations-face-security-risks-from-excessive-ai-autonomy
-2026-10-30T23:26:45 https://www.scworld.com/brief/gchq-faces-scrutiny-over-lost-storage-drives-and-data-handling-failures
-2026-10-30T23:29:47 https://www.scworld.com/brief/sophisticated-malware-targets-government-specific-windows-systems-in-asia
-2026-10-30T23:32:34 https://www.scworld.com/brief/anthropic-files-for-initial-public-offering-amid-broader-tech-market-volatility
-2026-10-30T23:38:26 https://www.scworld.com/brief/ai-generated-code-security-shows-first-significant-improvement-in-a-year
-2026-10-31T00:31:07 https://www.csoonline.com/article/4242913/choosing-a-waap-in-2026-3-questions-that-separate-the-shortlist.html
 2026-10-31T04:56:12 https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html
 2026-10-31T05:33:41 https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html
 2026-10-31T08:27:43 https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html
@@ -4222,3 +4203,4 @@
 2026-11-29T14:50:46 https://securityaffairs.com/204244/malware/security-affairs-malware-newsletter-round-124.html
 2026-11-29T16:30:40 https://securityaffairs.com/204269/ai/security-affairs-ai-cybersecurity-newsletter-round-10.html
 2026-11-29T18:49:02 https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors
+2026-11-29T21:02:10 https://isc.sans.edu/diary/rss/33556
