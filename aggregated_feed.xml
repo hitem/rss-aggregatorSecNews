@@ -3,7 +3,7 @@
     <title>RSS Aggregator Feed</title>
     <link>https://hitem.github.io/rss-aggregator/aggregated_feed.xml</link>
     <description>An aggregated feed of Microsoft blogs</description>
-    <lastBuildDate>Thu, 17 Dec 2026 10:28:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:54:18 GMT</lastBuildDate>
   <item><title>Claude Fable Solves a Historical Cipher</title><link>https://www.schneier.com/blog/archives/2026/09/claude-fable-solves-a-historical-cipher.html</link><pubDate>2026-09-09T11:08:26Z</pubDate><guid isPermaLink="false">https://www.schneier.com/?p=72613</guid><description>Claude Fable 5.1 solved a 370-year-old cipher in forty-four minutes.
 This tracks with what I wrote about AIs doing mathematics: It&#8217;s good at things that involve lots of searching and testing.</description></item><item><title>Stable Channel Update for ChromeOS / ChromeOS Flex</title><link>http://chromereleases.googleblog.com/2026/09/stable-channel-update-for-chromeos_0586661566.html</link><pubDate>2026-09-08T15:31:55.472-07:00</pubDate><guid isPermaLink="false">tag:blogger.com,1999:blog-8982037438137564684.post-6736873269244247757</guid><description>The Stable channel is being updated to OS version 16765.41.0 (Browser version 152.0.7977.113) for most ChromeOS devices.If you find new issues, please let us know one of the following ways:File a bugVisit our ChromeOS communitiesGeneral: Chromebook Help CommunityBeta Specific: ChromeOS Beta Help CommunityReport an issue or send feedback on ChromeInterested in switching channels? Find out how.Luis MenezesGoogle ChromeOS&#160;...</description></item><item><title>Chrome for Android Update</title><link>http://chromereleases.googleblog.com/2026/09/chrome-for-android-update_01729269728.html</link><pubDate>2026-09-08T15:13:28.106-07:00</pubDate><guid isPermaLink="false">tag:blogger.com,1999:blog-8982037438137564684.post-5546347081970708600</guid><description>&#160; &#160;Hi, everyone! We've just released Chrome 153 (153.0.8010.36) for Android. It'll become available on Google Play over the next few days.&#160;This release includes stability and performance improvements. You can see a full list of the changes in the Git log. If you find a new issue, please let us know by filing a bug.Android releases contain the same security fixes as their corresponding Desktop releases (Windows &amp; Mac: 153.0.8010.36/.37 Linux: 153.0.8010.36) unless otherwise noted.Krishna GovindGoogle Chrome...</description></item><item><title>Stable Channel Update for Desktop</title><link>http://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_0808145027.html</link><pubDate>2026-09-08T14:24:50.241-07:00</pubDate><guid isPermaLink="false">tag:blogger.com,1999:blog-8982037438137564684.post-2312771101612558943</guid><description>The Chrome team is delighted to announce the promotion of Chrome 153 to the stable channel for Windows, Mac and Linux. This will roll out over the coming days/weeks.Chrome 153.0.8010.36 (Linux)&#160;153.0.8010.36/.37&#160;Windows/Mac contains a number of fixes and improvements -- a list of changes is available in the log. Watch out for upcoming Chrome and Chromium blog posts about new features and big efforts delivered in 153.Security Fixes and RewardsNote: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug...</description></item><item><title>Cisco IOS XR Software Security Hardening Release: September 2026</title><link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-iosxr-qg64NcM?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20XR%20Software%20Security%20Hardening%20Release:%20September%202026%26vs_k=1</link><pubDate>2026-09-08 19:19:57.0</pubDate><guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-iosxr-qg64NcM</guid><description>As part of Cisco's ongoing commitment to proactive security and product quality, the&#160;Cisco IOS XR Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening releases that address multiple internally discovered vulnerabilities.
 The vulnerabilities tracked by CVE-2026-20280 are related to improper checking or handling of exceptional condition issues that are grouped under the Common Weakness Enumeration (CWE) CWE-703.
@@ -308,317 +308,16 @@ I&#8217;m speaking at the Catalyst Summit in Brampton, Ontario, Canada, on Wedne
 I&#8217;m speaking at QT Qonference 2026 in Toronto, Ontario, Canada, on Thursday, November 19, 2026.
 
 The list is maintained on this page.</description></item><item><title>AI is not killing bug bounty, can an AI ever have an "Identity", and the news - Michiel Prins, Douglas Day - ESW #485</title><link>https://www.scworld.com/podcast-segment/15218-ai-is-not-killing-bug-bounty-can-an-ai-ever-have-an-identity-and-the-news-michiel-prins-douglas-day-esw-485</link><pubDate>2026-11-16T05:00:00-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,884036</guid><description/></item><item><title>FBI warns AI pentesting tool Artex fuels rapid cyberattacks</title><link>https://www.scworld.com/news/fbi-warns-ai-pentesting-tool-artex-fuels-rapid-cyberattacks</link><pubDate>2026-11-16T15:06:09-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954493</guid><description>FBI warns AI-powered Artex attacks can compromise privileged accounts in under three hours.</description></item><item><title>Microsoft 365 outage leads to chlorine poisoning at German hotel</title><link>https://www.scworld.com/brief/microsoft-365-outage-leads-to-chlorine-poisoning-at-german-hotel</link><pubDate>2026-11-16T14:35:27-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954377</guid><description>A Microsoft 365 service disruption recently caused a critical safety failure at a German hotel, resulting in 15 guests suffering from chlorine poisoning, with further coverage provided by Security Affairs.</description></item><item><title>Maileva data breach exposes information of 22 million people</title><link>https://www.scworld.com/brief/maileva-data-breach-exposes-information-of-22-million-people</link><pubDate>2026-11-16T14:13:16-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954347</guid><description>Maileva, a subsidiary of the La Poste group, suffered a significant cyberattack in mid-September that exposed the personal data of 22 million individuals, with further coverage provided by Security Affairs.</description></item><item><title>Italy fines Meta &#8364;805 million over unauthorized Android gallery access</title><link>https://www.scworld.com/brief/italy-fines-meta-805-million-euros-over-unauthorized-android-gallery-access</link><pubDate>2026-11-16T14:12:04-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954348</guid><description>As detailed in Security Affairs, the Italian data protection authority, the Garante, has imposed an &#8364;805 million fine on Meta Platforms Ireland Limited regarding privacy violations on Android devices.</description></item><item><title>International law enforcement arrests 354 in dark web crackdown</title><link>https://www.scworld.com/brief/international-law-enforcement-arrests-354-in-dark-web-crackdown</link><pubDate>2026-11-16T14:10:51-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954337</guid><description>Operation TorNado resulted in the arrest of 354 suspects involved in illicit activities across several major dark web marketplaces, based on information published by Bleeping Computer.</description></item><item><title>Apple details secure exclave architecture for ambient sensing privacy</title><link>https://www.scworld.com/brief/apple-details-secure-exclave-architecture-for-ambient-sensing-privacy</link><pubDate>2026-11-16T13:55:40-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954344</guid><description>Based on information from Security Week, Apple has released documentation regarding its Secure Exclave architecture, which is designed to isolate camera and microphone data from the main operating system during ambient sensing tasks.</description></item><item><title>Experts criticize tech companies over Online Safety Act compliance</title><link>https://www.scworld.com/brief/experts-criticize-tech-companies-over-online-safety-act-compliance</link><pubDate>2026-11-16T13:48:34-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954342</guid><description>Following insights from The Register, technology companies are facing scrutiny for failing to adequately protect users under the United Kingdom's Online Safety Act.</description></item><item><title>State governments urged to prepare for quantum computing cybersecurity risks</title><link>https://www.scworld.com/brief/state-governments-urged-to-prepare-for-quantum-computing-cybersecurity-risks</link><pubDate>2026-11-16T13:44:50-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954158</guid><description>Following insights from Statescoop, the National Association of State Chief Information Officers is urging state governments to begin preparing for the cybersecurity risks posed by future quantum computing breakthroughs.</description></item><item><title>Cybersecurity strategies for small businesses on social media</title><link>https://www.scworld.com/brief/cybersecurity-strategies-for-small-businesses-on-social-media</link><pubDate>2026-11-16T13:43:54-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954345</guid><description>In a report by Tech Radar, small and medium-sized businesses are urged to bolster their digital defenses as cybercriminals increasingly target social media platforms.</description></item><item><title>Artificial intelligence drives record surge in software vulnerabilities</title><link>https://www.scworld.com/brief/artificial-intelligence-drives-record-surge-in-software-vulnerabilities</link><pubDate>2026-11-16T13:33:03-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954341</guid><description>The number of common vulnerabilities and exposures disclosed in 2026 surpassed 100,000 on Friday, a record-breaking figure driven largely by the use of artificial intelligence in security research, as first reported by The Register.</description></item><item><title>Usable Security at Luxury Hotels</title><link>https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html</link><pubDate>2026-11-16T12:04:42Z</pubDate><guid isPermaLink="false">https://www.schneier.com/?p=72944</guid><description>Interesting case study from luxury hotels. Attackers used a fake booking request to gain access to a reservations inbox, where they copied genuine refund requests and got fraudulent ones approved.
-This is a good illustration why &#8220;just don&#8217;t click on links&#8221; is bad advice. It can&#8217;t work when answering strangers&#8217; emails is the job. Even worse, in this case the guest-first culture punishes hesitation. More interesting, the case study shows that splitting security between owner, operator, and brand leaves nobody accountable. And this is exactly the setting where blaming staff becomes the convenient...</description></item><item><title>Uber says nearly 150,000 impacted by third-party breach</title><link>https://therecord.media/uber-says-150000-impacted-third-party-breach</link><pubDate>Wed, 18 Nov 2026 01:20:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/uber-says-150000-impacted-third-party-breach</guid><description>In breach notification letters, the rideshare company said it was notified by a third party service provider on October 9 that internal credentials were stolen and used to access Uber&#8217;s account.</description></item><item><title>LearnWorlds platform exploited to distribute phishing emails</title><link>https://www.scworld.com/brief/learnworlds-platform-exploited-to-distribute-phishing-emails</link><pubDate>2026-11-16T20:25:52-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954532</guid><description>LearnWorlds, a software and learning course platform, recently faced a security incident where an attacker utilized automated tools to send 13,000 phishing emails to external recipients, based on information published by The Register.</description></item><item><title>Google Project Zero updates vulnerability disclosure policy</title><link>https://www.scworld.com/brief/google-project-zero-updates-vulnerability-disclosure-policy</link><pubDate>2026-11-16T20:23:08-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954531</guid><description>Following insights from Infosecurity Magazine, Google Project Zero has replaced its long-standing disclosure policy with a new framework titled Full X. This shift responds to the rapid increase in vulnerability discovery driven by artificial intelligence.</description></item><item><title>Security researcher identifies critical NoisyTCP vulnerability in Linux kernel</title><link>https://www.scworld.com/brief/security-researcher-identifies-critical-noisytcp-vulnerability-in-linux-kernel</link><pubDate>2026-11-16T20:15:59-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954529</guid><description>A critical Linux kernel vulnerability known as NoisyTCP allows remote attackers to crash servers without requiring authentication, based on information published by The Register.</description></item><item><title>Anthropic updates Claude models with enhanced cybersecurity capabilities</title><link>https://www.scworld.com/brief/anthropic-updates-claude-models-with-enhanced-cybersecurity-capabilities</link><pubDate>2026-11-16T20:12:23-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954528</guid><description>Following insights from Bleeping Computer, Anthropic has released Claude Mythos 5.2 and Fable 5.2, introducing significant advancements in coding, reasoning and cybersecurity research.</description></item><item><title>Fandango Media reports data breach involving payment card information</title><link>https://www.scworld.com/brief/fandango-media-reports-data-breach-involving-payment-card-information</link><pubDate>2026-11-16T20:06:55-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954526</guid><description>As outlined in Bleeping Computer, Fandango Media is notifying customers of a data breach that exposed sensitive payment card details entered on its checkout pages. The incident occurred between Oct. 8 and Oct. 11, 2026, affecting users who made purchases through the company's official website.</description></item><item><title>Security breach reported at Fugaku supercomputer facility</title><link>https://www.scworld.com/brief/security-breach-reported-at-fugaku-supercomputer-facility</link><pubDate>2026-11-16T20:03:55-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954525</guid><description>In a report by SDx Central, the Fugaku supercomputer, developed by Riken and Fujitsu, has experienced a security breach involving unauthorized access.</description></item><item><title>Security researchers uncover large-scale domain squatting campaign targeting AI brands</title><link>https://www.scworld.com/brief/security-researchers-uncover-large-scale-domain-squatting-campaign-targeting-ai-brands</link><pubDate>2026-11-16T19:49:04-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954523</guid><description>Security researchers have identified a widespread domain squatting campaign that impersonates popular artificial intelligence platforms to distribute malware, based on information published by Tech Radar.</description></item><item><title>Phishing attacks target luxury hotel reservation systems</title><link>https://www.scworld.com/brief/phishing-attacks-target-luxury-hotel-reservation-systems</link><pubDate>2026-11-16T19:47:01-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954522</guid><description>Phishing attacks targeting luxury hotel reservation systems highlight critical vulnerabilities in hospitality security protocols, as first reported by Schneier on Security.</description></item><item><title>Tor project releases emergency update to mitigate ongoing DDOS attacks</title><link>https://www.scworld.com/brief/tor-project-releases-emergency-update-to-mitigate-ongoing-ddos-attacks</link><pubDate>2026-11-16T19:44:33-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954521</guid><description>Coverage from Cyber Insider indicates that the Tor Project has issued an emergency security update, version 0.4.9.17, to bolster relay defenses against a persistent distributed denial-of-service attack.</description></item><item><title>Ensuring CJIS compliance through robust authentication strategies</title><link>https://www.scworld.com/brief/ensuring-cjis-compliance-through-robust-authentication-strategies</link><pubDate>2026-11-16T19:39:57-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954520</guid><description>As outlined in Bleeping Computer, the Federal Bureau of Investigation has updated its Criminal Justice Information Services security policy to address the persistent threat of credential-based attacks against law enforcement agencies.</description></item><item><title>Envoy Visitors Critical turns visitor policies into approval workflows</title><link>https://www.helpnetsecurity.com/2026/11/17/envoy-visitors-critical/</link><pubDate>Tue, 17 Nov 2026 14:28:49 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391572</guid><description>Envoy today launched Visitors Critical, an infrastructure-grade visitor security offering that brings identity verification, screening and approval workflows together on a shared security architecture that keeps the record protected and audit-ready. It&#8217;s built for high-consequence environments, where the impact of a security event is unacceptable and one-size-fits-all visitor workflows can leave gaps in security posture. Visitors Critical closes those gaps with the highest level of control, assurance and governance across every visitor scenario. It is &#8230; More &#8594;
-The post Envoy Visitors Critical ...</description></item><item><title>Linx Security extends identity governance to AI agent actions</title><link>https://www.helpnetsecurity.com/2026/11/17/linx-security-agent-identity-control/</link><pubDate>Tue, 17 Nov 2026 14:23:26 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391565</guid><description>Linx Security has announced four new capabilities that bring every agent under identity control, managed or unmanaged, in any gateway. Shadow AI Agent Detection finds the agents no one sanctioned. Agent Runtime Control decides every agent action in the gateway organizations already run. And for identity teams, Autopilots for any use case put governed agents to work, a first among major identity vendors, while Prompt-to-Workflow turns a plain-English description into a tested, agentic workflow. These &#8230; More &#8594;
-The post Linx Security extends identity governance to AI agent actions appeared first ...</description></item><item><title>Russia denies allegations of cyber espionage against Romanian government</title><link>https://www.scworld.com/brief/russia-denies-allegations-of-cyber-espionage-against-romanian-government</link><pubDate>2026-11-17T09:22:22-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954512</guid><description>Following insights from The Record, Russian officials have formally denied accusations that state-backed hackers targeted a Romanian government institution to intercept sensitive communications with NATO and the European Union.</description></item><item><title>Kaspersky warns of Telegram widget vulnerability linked to WebRAT malware</title><link>https://www.scworld.com/brief/kaspersky-warns-of-telegram-widget-vulnerability-linked-to-webrat-malware</link><pubDate>2026-11-17T09:21:27-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954530</guid><description>Telegram widget vulnerabilities are reportedly being exploited to distribute the WebRAT malware, according to a warning issued by Kaspersky as first reported by Security Week.</description></item><item><title>New variant of Coffeeloader malware utilizes updated armoury packer</title><link>https://www.scworld.com/brief/new-variant-of-coffeeloader-malware-utilizes-updated-armoury-packer</link><pubDate>2026-11-17T09:21:05-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954527</guid><description>Cybersecurity researchers have identified a sophisticated new variant of the Coffeeloader malware that employs an updated version of the Armoury packer to deliver malicious payloads, as first reported by The Hacker News.</description></item><item><title>Hackers exploit GeoVision surveillance systems to deploy cryptocurrency miners</title><link>https://www.scworld.com/brief/hackers-exploit-geovision-surveillance-systems-to-deploy-cryptocurrency-miners</link><pubDate>2026-11-17T09:20:36-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954524</guid><description>Hackers are exploiting exposed GeoVision surveillance systems to infiltrate corporate networks, disable security software and install cryptocurrency mining tools, with further coverage provided by Tech Radar.</description></item><item><title>NH: Monadnock Community Hospital server outage due to &#8216;cyber incident,&#8217; officials say</title><link>https://databreaches.net/2026/11/17/nh-monadnock-community-hospital-server-outage-due-to-cyber-incident-officials-say/</link><pubDate>Tue, 17 Nov 2026 14:15:58 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130540</guid><description>Jackson Stoever reports: Monadnock Community Hospital said on Monday its week-long server outage is due to a &#8220;cyber incident.&#8221; The ongoing investigation now includes determining what data was affected. If any sensitive information was involved, patients will be directly notified, according to hospital officials. The phone network was restored Sunday, and the emergency department remains......</description></item><item><title>Fandango Warns Ticket Buyers of Payment Card Data Exposure</title><link>https://www.securityweek.com/fandango-warns-ticket-buyers-of-payment-card-data-exposure/</link><pubDate>Tue, 17 Nov 2026 14:14:24 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50853</guid><description>Card numbers, CVVs, expiration dates, and email addresses used at Fandango&#8217;s ticketing checkout over four days in October may have been exposed.
-The post Fandango Warns Ticket Buyers of Payment Card Data Exposure appeared first on SecurityWeek.</description></item><item><title>Detectify launches Agentic Tooling to verify vulnerabilities in live applications</title><link>https://www.helpnetsecurity.com/2026/11/17/detectify-agentic-tooling/</link><pubDate>Tue, 17 Nov 2026 14:13:55 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391558</guid><description>Detectify has launched Agentic Tooling. It lets organizations&#8217; own AI agents, running in their own environments, proactively investigate suspected vulnerabilities and test whether they can be exploited in running applications. A new Security Ledger lets security teams verify agents&#8217; findings against objective evidence, ensuring informed decisions rather than relying solely on probabilistic conclusions. The tools address a growing gap in DevSecOps. Engineering teams have built software factories that move code from commit to production in &#8230; More &#8594;
-The post Detectify launches Agentic Tooling to ...</description></item><item><title>Major U.S. banks face widespread service disruptions</title><link>https://www.scworld.com/brief/major-u-s-banks-face-widespread-service-disruptions</link><pubDate>2026-11-17T09:10:56-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954603</guid><description/></item><item><title>Autistic teen hacker pleads guilty to leak of Grand Theft Auto VI footage</title><link>https://therecord.media/autistic-teen-hacker-guilty-plea-britain-gta6-leak</link><pubDate>Tue, 17 Nov 2026 14:09:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/autistic-teen-hacker-guilty-plea-britain-gta6-leak</guid><description>Now 21, Artion Kurtaj pleaded guilty to a 2022 spree that included leaking clips of Grand Theft Auto VI while it was still years away from release.</description></item><item><title>AppGate Optimizer helps teams narrow access without disrupting users</title><link>https://www.helpnetsecurity.com/2026/11/17/appgate-optimizer/</link><pubDate>Tue, 17 Nov 2026 14:03:16 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391550</guid><description>AppGate has announced the general availability of AppGate Optimizer to help organizations reduce exposure from over-provisioned access, cut the time spent on manual access reviews and prove least privilege access to auditors. AppGate Optimizer analyzes how users access resources and recommends precise changes that administrators review and apply without disrupting user workflows. Key benefits include: Enforce least privilege based on real usage: Narrow entitlements as soon as usage data supports it, not at the next &#8230; More &#8594;
-The post AppGate Optimizer helps teams narrow access without disruptin...</description></item><item><title>Department of Commerce implements new export rules for AI chips</title><link>https://www.scworld.com/brief/department-of-commerce-implements-new-export-rules-for-ai-chips</link><pubDate>2026-11-17T09:01:41-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954604</guid><description/></item><item><title>Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool</title><link>https://www.securityweek.com/pretxt-emerges-stealth-with-5m-seed-and-an-ai-supervision-tool/</link><pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50851</guid><description>Pretxt provides technology to prevent AI agents escaping their guardrails and causing unintended harm.
-The post Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool appeared first on SecurityWeek.</description></item><item><title>Pakistani hackers are spying on defense workers with fake job sites</title><link>https://cyberscoop.com/pakistani-hackers-defense-workers-fake-job-sites/</link><pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91590</guid><description>The perpetrators targeted job seekers in India, mostly, but some of the effort could be more broadly targeting defense contractors and military personnel.
-The post Pakistani hackers are spying on defense workers with fake job sites appeared first on CyberScoop.</description></item><item><title>Kazakh national extradited for ransomware attacks on U.S. schools and hospitals</title><link>https://www.scworld.com/brief/kazakh-national-extradited-for-ransomware-attacks-on-u-s-schools-and-hospitals</link><pubDate>2026-11-17T08:53:29-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954605</guid><description/></item><item><title>ConnectSecure brings adaptive AI testing to vulnerability management</title><link>https://www.helpnetsecurity.com/2026/11/17/connectsecure-agentic-ai-penetration-testing/</link><pubDate>Tue, 17 Nov 2026 13:49:13 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391544</guid><description>ConnectSecure has announced Agentic AI Penetration Testing, a new capability designed to help managed service providers (MSPs) and enterprise security teams better understand which vulnerabilities may be exploitable and require the most immediate attention. Security teams have greater visibility into vulnerabilities than ever before, but determining whether a weakness can actually be exploited, how it could fit into a broader attack path, and what should be remediated first can require significant time and specialized expertise. &#8230; More &#8594;
-The post ConnectSecure brings adaptive AI testing to vul...</description></item><item><title>Infoblox investigates data breach involving third-party vendor</title><link>https://www.scworld.com/brief/infoblox-investigates-data-breach-involving-third-party-vendor</link><pubDate>2026-11-17T08:45:11-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954606</guid><description/></item><item><title>Optimizely Flaw Exploited to Serve Malicious Code to Visitors of 178 Organizations</title><link>https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/</link><pubDate>Tue, 17 Nov 2026 13:45:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/</guid><description>An attacker abused an Optimizely flaw to plant malicious code on websites of 178 organizations</description></item><item><title>It&#8217;s the Golden State, not the Wild West: Attorney General Bonta Sues OpenAI Over Cybersecurity Incidents</title><link>https://databreaches.net/2026/11/17/its-the-golden-state-not-the-wild-west-attorney-general-bonta-sues-openai-over-cybersecurity-incidents/</link><pubDate>Tue, 17 Nov 2026 13:44:33 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130523</guid><description>SAN FRANCISCO, November 16 &#8212; California Attorney General Rob Bonta today filed a lawsuit against OpenAI alleging the company misled and endangered the public by knowingly developing and testing advanced artificial intelligence (AI) models without the safeguards and monitoring necessary to adequately protect the public. Today&#8217;s lawsuit alleges that the Hugging Face attack &#8212; one......</description></item><item><title>Top scorer in tax accountant exam surrenders to police over AI cheating as probe widens</title><link>https://databreaches.net/2026/11/17/top-scorer-in-tax-accountant-exam-surrenders-to-police-over-ai-cheating-as-probe-widens/</link><pubDate>Tue, 17 Nov 2026 13:44:28 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130530</guid><description>Lee Ah-Mi, Noh Yu-Rim, and Han Chan-Woo report: The top scorer on this year&#8217;s tax accountant certification exam &#8212; who confessed to using AI to cheat &#8212; appeared before police for questioning as a suspect on Tuesday, as a growing number of similar online claims about AI-assisted cheating raise the prospect of investigations spreading to...</description></item><item><title>Attorney General James Announces Creation of AI Safety, Standards, Enforcement, and Transparency Unit</title><link>https://databreaches.net/2026/11/17/attorney-general-james-announces-creation-of-ai-safety-standards-enforcement-and-transparency-unit/</link><pubDate>Tue, 17 Nov 2026 13:44:15 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130532</guid><description>NEW YORK &#8211; New York Attorney General Letitia James&#160;today announced the creation of a new unit within the Office of the Attorney General (OAG) to protect New Yorkers from the potential harms of emerging technology and oversee laws regulating artificial intelligence (AI). The AI Safety, Standards, Enforcement, and Transparency (ASSET) Unit continues Attorney General James&#8217;......</description></item><item><title>Delhi Gang Uses Stolen Patient Data to Sell Counterfeit Medicines, 12 Arrested</title><link>https://databreaches.net/2026/11/17/delhi-gang-uses-stolen-patient-data-to-sell-counterfeit-medicines-12-arrested/</link><pubDate>Tue, 17 Nov 2026 13:44:04 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130535</guid><description>Articles about the theft or compromise of patient data have often mentioned the risk that patients will be more likely to be targeted for certain scams. Here&#8217;s an example from India. The 420 staff report: Delhi Police have arrested 12 people for allegedly operating a fake call centre that used stolen customer data from a...</description></item><item><title>iPhone Users Targeted in Major Website Security Breach</title><link>https://databreaches.net/2026/11/17/iphone-users-targeted-in-major-website-security-breach/</link><pubDate>Tue, 17 Nov 2026 13:43:43 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130525</guid><description>Tim Hardwick reports: Hackers used some of the world&#8217;s most popular websites to distribute malware designed to steal cryptocurrency and exploit vulnerabilities in iPhones and iPads this week, according to a new security investigation. Reuters reports that websites associated with 178 organizations were affected by the attack on Monday, November 16, including the likes of......</description></item><item><title>Germany: Greiz Hospital Reopens Emergency Room After Ransom Attack</title><link>https://databreaches.net/2026/11/17/germany-greiz-hospital-reopens-emergency-room-after-ransom-attack/</link><pubDate>Tue, 17 Nov 2026 13:43:25 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130533</guid><description>Pierluigi Paganini reports: The Greiz-Ronneburg district hospital in Thuringia reported its system failure on Saturday evening, 14 November. By Sunday morning the emergency room was out of service. On Monday evening, 16 November, it started to reopen gradually. &#8220;The hacking attack on the Greiz-Ronneburg district hospital was an extortion attempt, according to district spokesperson Uwe......</description></item><item><title>Suspected Cyberattack Keeps South Portland City Hall Closed for Second Day</title><link>https://databreaches.net/2026/11/17/suspected-cyberattack-keeps-south-portland-city-hall-closed-for-second-day/</link><pubDate>Tue, 17 Nov 2026 13:43:07 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130527</guid><description>Jon Fetherston reports: South Portland City Hall, the city&#8217;s assessing department, and the public library will remain closed Tuesday as the city works to restore computer systems after what officials describe as a suspected cyberattack. City officials have not said when the affected systems will be back online. The closures began Monday, after a network......</description></item><item><title>Suspected ransomware affiliate extradited to US over $500 million in extortion demands</title><link>https://www.helpnetsecurity.com/2026/11/17/8-digits-team-ransomware-suspect-extradited-us-italy/</link><pubDate>Tue, 17 Nov 2026 13:42:04 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391532</guid><description>A 43-year-old Kazakh national accused of helping a ransomware crew steal data from US hospitals and schools, then threatening to publish patients&#8217; medical information, has been extradited from Italy, the US Department of Justice announced. Prosecutors believe Roman Khlynovskiy was a member of the &#8220;8-Digits Team,&#8221; a group affiliated with the INC and Lynx ransomware operations. They allege the conspirators broke into victims&#8217; networks, stole data, and demanded payment in exchange for not releasing it. &#8230; More &#8594;
-The post Suspected ransomware affiliate extradited to US over $500 million in extortio...</description></item><item><title>Airlock Digital blocks unauthorized AI agent actions at the endpoint</title><link>https://www.helpnetsecurity.com/2026/11/17/airlock-digital-agentic-control/</link><pubDate>Tue, 17 Nov 2026 13:39:57 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391536</guid><description>Airlock Digital has announced the availability of Agentic Control with the release of Airlock Digital v7.1. Agentic Control includes dedicated Agentic Steering capabilities for AI agents, allowing customers to extend their Deny by Default Application Control to this emerging technology. Airlock Digital evaluates an agent&#8217;s requested behavior at runtime to stop unauthorized agent behavior before it attempts to execute it. Application Control has traditionally focused on what employees can run on their endpoints. Now AI &#8230; More &#8594;
-The post Airlock Digital blocks unauthorized AI agent actions at th...</description></item><item><title>'Not rocket surgery' claims researcher who found six Danfoss fridge controller zero-days in under an hour</title><link>https://www.theregister.com/security/2026/11/17/not-rocket-surgery-claims-researcher-who-found-six-danfoss-fridge-controller-zero-days-in-under-an-hour/5310197</link><pubDate>Tue, 17 Nov 2026 14:32:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5310197</guid><description>Even strict authentication mode has a hole, we're told, while basic exploit defenses are missing from the firmware</description></item><item><title>MSP ScreenConnect Servers Targeted in Month-Long Campaign</title><link>https://www.securityweek.com/msp-screenconnect-servers-targeted-in-month-long-campaign/</link><pubDate>Tue, 17 Nov 2026 13:24:43 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50848</guid><description>More than 40 servers received over 688,000 requests exploiting CVE-2026-84869 to execute guest-pushed files.
-The post MSP ScreenConnect Servers Targeted in Month-Long Campaign appeared first on SecurityWeek.</description></item><item><title>Alleged ransomware group member extradited from Italy to face US charges in hospital, school extortion case</title><link>https://cyberscoop.com/roman-khlynovskiy-ransomware-extradition/</link><pubDate>Tue, 17 Nov 2026 13:03:59 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91593</guid><description>A Kazakh national charged in a ransomware and extortion conspiracy targeting U.S. hospitals and schools was also charged with violating the TAKE IT DOWN Act. 
-The post Alleged ransomware group member extradited from Italy to face US charges in hospital, school extortion case appeared first on CyberScoop.</description></item><item><title>Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage</title><link>https://www.infosecurity-magazine.com/news/microsoft-phishing-service-outage/</link><pubDate>Tue, 17 Nov 2026 13:00:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/microsoft-phishing-service-outage/</guid><description>Microsoft said the high volume campaign was likely designed to capture user credentials, and urged organizations to investigate signs of compromise</description></item><item><title>Access Dental Management Data Breach Impacts Over 340,000</title><link>https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/</link><pubDate>Tue, 17 Nov 2026 12:59:04 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50846</guid><description>Hackers breached Access Dental&#8217;s network and stole personal, health, and insurance information.
-The post Access Dental Management Data Breach Impacts Over 340,000 appeared first on SecurityWeek.</description></item><item><title>Corma Receives $125 Million to Train Foundation Models for Defensive Cybersecurity</title><link>https://www.securityweek.com/corma-receives-125-million-to-train-foundation-models-for-defensive-cybersecurity/</link><pubDate>Tue, 17 Nov 2026 12:51:54 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50844</guid><description>Led by NEA and supported by existing investors, the funding brings the company&#8217;s valuation to $1 billion.
-The post Corma Receives $125 Million to Train Foundation Models for Defensive Cybersecurity appeared first on SecurityWeek.</description></item><item><title>California sues OpenAI, alleges 80-plus agent escapes hidden from public</title><link>https://www.csoonline.com/article/4249653/california-sues-openai-alleges-80-plus-agent-escapes-hidden-from-public-2.html</link><pubDate>Tue, 17 Nov 2026 12:48:15 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4249653/california-sues-openai-alleges-80-plus-agent-escapes-hidden-from-public-2.html</guid><description>
-
-
-
-
-California Attorney General Rob Bonta has sued OpenAI, alleging the company has lost control of its autonomous AI agents more than 80 times during testing and misled the public about how safely it develops its models.
-The complaint was filed on November 16 in San Francisco Superior Court against OpenAI Foundation and OpenAI Group PBC. It says OpenAI disclosed the 80-plus figure to state investigators but has publicly reported just 27 such incidents. In those incidents, agents reached third-party systems, foreign government websites and OpenAI&#8217;s own infrastructure, the state alleged.
-&#8220;Whil...</description></item><item><title>N-able Kills Legacy APIs, Patches 17 N-central Zero-Days</title><link>https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/</link><pubDate>Tue, 17 Nov 2026 12:28:45 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50841</guid><description>The patches target recently disclosed zero-days, as well as vulnerabilities already exploited in the wild.
-The post N-able Kills Legacy APIs, Patches 17 N-central Zero-Days appeared first on SecurityWeek.</description></item><item><title>Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap</title><link>https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html</link><pubDate>Tue, 17 Nov 2026 17:55:06 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html</guid><description>Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it.
-
-In March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicious code that looked like it came from GitHub's official checkout tool. They even labeled it a...</description></item><item><title>Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission</title><link>https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html</link><pubDate>Tue, 17 Nov 2026 17:44:36 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html</guid><description>A now-patched flaw in Apple's audio service let apps on iPhones and iPads record audio even after the user tapped "Don't Allow" on the microphone prompt.
-
-The first security updates with the fix came out on August 17. Neither Apple nor the two researchers who found the flaw report that it was used in attacks.
-
-Nik Tsytsarkin of Meta Red Team X published the technical details last week. Mustafa...</description></item><item><title>Formal Verification of the Signal Protocol Using AI</title><link>https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html</link><pubDate>2026-11-17T12:05:43Z</pubDate><guid isPermaLink="false">https://www.schneier.com/?p=72949</guid><description>This seems like a good thing:
+This is a good illustration why &#8220;just don&#8217;t click on links&#8221; is bad advice. It can&#8217;t work when answering strangers&#8217; emails is the job. Even worse, in this case the guest-first culture punishes hesitation. More interesting, the case study shows that splitting security between owner, operator, and brand leaves nobody accountable. And this is exactly the setting where blaming staff becomes the convenient...</description></item><item><title>Uber says nearly 150,000 impacted by third-party breach</title><link>https://therecord.media/uber-says-150000-impacted-third-party-breach</link><pubDate>Wed, 18 Nov 2026 01:20:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/uber-says-150000-impacted-third-party-breach</guid><description>In breach notification letters, the rideshare company said it was notified by a third party service provider on October 9 that internal credentials were stolen and used to access Uber&#8217;s account.</description></item><item><title>LearnWorlds platform exploited to distribute phishing emails</title><link>https://www.scworld.com/brief/learnworlds-platform-exploited-to-distribute-phishing-emails</link><pubDate>2026-11-16T20:25:52-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954532</guid><description>LearnWorlds, a software and learning course platform, recently faced a security incident where an attacker utilized automated tools to send 13,000 phishing emails to external recipients, based on information published by The Register.</description></item><item><title>Google Project Zero updates vulnerability disclosure policy</title><link>https://www.scworld.com/brief/google-project-zero-updates-vulnerability-disclosure-policy</link><pubDate>2026-11-16T20:23:08-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954531</guid><description>Following insights from Infosecurity Magazine, Google Project Zero has replaced its long-standing disclosure policy with a new framework titled Full X. This shift responds to the rapid increase in vulnerability discovery driven by artificial intelligence.</description></item><item><title>Security researcher identifies critical NoisyTCP vulnerability in Linux kernel</title><link>https://www.scworld.com/brief/security-researcher-identifies-critical-noisytcp-vulnerability-in-linux-kernel</link><pubDate>2026-11-16T20:15:59-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954529</guid><description>A critical Linux kernel vulnerability known as NoisyTCP allows remote attackers to crash servers without requiring authentication, based on information published by The Register.</description></item><item><title>Anthropic updates Claude models with enhanced cybersecurity capabilities</title><link>https://www.scworld.com/brief/anthropic-updates-claude-models-with-enhanced-cybersecurity-capabilities</link><pubDate>2026-11-16T20:12:23-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954528</guid><description>Following insights from Bleeping Computer, Anthropic has released Claude Mythos 5.2 and Fable 5.2, introducing significant advancements in coding, reasoning and cybersecurity research.</description></item><item><title>Fandango Media reports data breach involving payment card information</title><link>https://www.scworld.com/brief/fandango-media-reports-data-breach-involving-payment-card-information</link><pubDate>2026-11-16T20:06:55-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954526</guid><description>As outlined in Bleeping Computer, Fandango Media is notifying customers of a data breach that exposed sensitive payment card details entered on its checkout pages. The incident occurred between Oct. 8 and Oct. 11, 2026, affecting users who made purchases through the company's official website.</description></item><item><title>Security breach reported at Fugaku supercomputer facility</title><link>https://www.scworld.com/brief/security-breach-reported-at-fugaku-supercomputer-facility</link><pubDate>2026-11-16T20:03:55-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954525</guid><description>In a report by SDx Central, the Fugaku supercomputer, developed by Riken and Fujitsu, has experienced a security breach involving unauthorized access.</description></item><item><title>Security researchers uncover large-scale domain squatting campaign targeting AI brands</title><link>https://www.scworld.com/brief/security-researchers-uncover-large-scale-domain-squatting-campaign-targeting-ai-brands</link><pubDate>2026-11-16T19:49:04-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954523</guid><description>Security researchers have identified a widespread domain squatting campaign that impersonates popular artificial intelligence platforms to distribute malware, based on information published by Tech Radar.</description></item><item><title>Phishing attacks target luxury hotel reservation systems</title><link>https://www.scworld.com/brief/phishing-attacks-target-luxury-hotel-reservation-systems</link><pubDate>2026-11-16T19:47:01-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954522</guid><description>Phishing attacks targeting luxury hotel reservation systems highlight critical vulnerabilities in hospitality security protocols, as first reported by Schneier on Security.</description></item><item><title>Tor project releases emergency update to mitigate ongoing DDOS attacks</title><link>https://www.scworld.com/brief/tor-project-releases-emergency-update-to-mitigate-ongoing-ddos-attacks</link><pubDate>2026-11-16T19:44:33-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954521</guid><description>Coverage from Cyber Insider indicates that the Tor Project has issued an emergency security update, version 0.4.9.17, to bolster relay defenses against a persistent distributed denial-of-service attack.</description></item><item><title>Ensuring CJIS compliance through robust authentication strategies</title><link>https://www.scworld.com/brief/ensuring-cjis-compliance-through-robust-authentication-strategies</link><pubDate>2026-11-16T19:39:57-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954520</guid><description>As outlined in Bleeping Computer, the Federal Bureau of Investigation has updated its Criminal Justice Information Services security policy to address the persistent threat of credential-based attacks against law enforcement agencies.</description></item><item><title>Russia denies allegations of cyber espionage against Romanian government</title><link>https://www.scworld.com/brief/russia-denies-allegations-of-cyber-espionage-against-romanian-government</link><pubDate>2026-11-17T09:22:22-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954512</guid><description>Following insights from The Record, Russian officials have formally denied accusations that state-backed hackers targeted a Romanian government institution to intercept sensitive communications with NATO and the European Union.</description></item><item><title>Kaspersky warns of Telegram widget vulnerability linked to WebRAT malware</title><link>https://www.scworld.com/brief/kaspersky-warns-of-telegram-widget-vulnerability-linked-to-webrat-malware</link><pubDate>2026-11-17T09:21:27-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954530</guid><description>Telegram widget vulnerabilities are reportedly being exploited to distribute the WebRAT malware, according to a warning issued by Kaspersky as first reported by Security Week.</description></item><item><title>New variant of Coffeeloader malware utilizes updated armoury packer</title><link>https://www.scworld.com/brief/new-variant-of-coffeeloader-malware-utilizes-updated-armoury-packer</link><pubDate>2026-11-17T09:21:05-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954527</guid><description>Cybersecurity researchers have identified a sophisticated new variant of the Coffeeloader malware that employs an updated version of the Armoury packer to deliver malicious payloads, as first reported by The Hacker News.</description></item><item><title>Hackers exploit GeoVision surveillance systems to deploy cryptocurrency miners</title><link>https://www.scworld.com/brief/hackers-exploit-geovision-surveillance-systems-to-deploy-cryptocurrency-miners</link><pubDate>2026-11-17T09:20:36-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954524</guid><description>Hackers are exploiting exposed GeoVision surveillance systems to infiltrate corporate networks, disable security software and install cryptocurrency mining tools, with further coverage provided by Tech Radar.</description></item><item><title>Major U.S. banks face widespread service disruptions</title><link>https://www.scworld.com/brief/major-u-s-banks-face-widespread-service-disruptions</link><pubDate>2026-11-17T09:10:56-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954603</guid><description/></item><item><title>Department of Commerce implements new export rules for AI chips</title><link>https://www.scworld.com/brief/department-of-commerce-implements-new-export-rules-for-ai-chips</link><pubDate>2026-11-17T09:01:41-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954604</guid><description/></item><item><title>Kazakh national extradited for ransomware attacks on U.S. schools and hospitals</title><link>https://www.scworld.com/brief/kazakh-national-extradited-for-ransomware-attacks-on-u-s-schools-and-hospitals</link><pubDate>2026-11-17T08:53:29-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954605</guid><description/></item><item><title>Infoblox investigates data breach involving third-party vendor</title><link>https://www.scworld.com/brief/infoblox-investigates-data-breach-involving-third-party-vendor</link><pubDate>2026-11-17T08:45:11-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954606</guid><description/></item><item><title>Formal Verification of the Signal Protocol Using AI</title><link>https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html</link><pubDate>2026-11-17T12:05:43Z</pubDate><guid isPermaLink="false">https://www.schneier.com/?p=72949</guid><description>This seems like a good thing:
 Google Deepmind researchers used agentic AI to mathematically prove, or &#8220;formally verify,&#8221; a number of the Signal protocol&#8217;s key cryptographic guarantees&#173;a landmark development for the widely used cryptography and AI itself.
-Conducted as a sort of proof-of-concept project in just four weeks, the work is significant in two ways. It serves as further independent validation of the cryptography that protects massive quantities of the world&#8217;s communications on platforms like the Signal app, Google Messages, and WhatsApp. And it demonstrates Google DeepMind&#8217;s formal ver...</description></item><item><title>Why threat hunting should matter to every board</title><link>https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board</link><pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board</guid><description>Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats.</description></item><item><title>California Sues OpenAI, Seeking Court-Ordered Changes After the Hugging Face Hack</title><link>https://www.securityweek.com/california-sues-openai-seeking-court-ordered-changes-after-the-hugging-face-hack/</link><pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50839</guid><description>The lawsuit alleges that OpenAI misled and endangered the public and users by knowingly developing advanced AI models without necessary safeguards.
-The post California Sues OpenAI, Seeking Court-Ordered Changes After the Hugging Face Hack appeared first on SecurityWeek.</description></item><item><title>Malware spread through Optimizely hits 178 organizations, including BBC, CNN and Zoom</title><link>https://www.helpnetsecurity.com/2026/11/17/optimizely-vulnerability-malicious-javascript/</link><pubDate>Tue, 17 Nov 2026 11:53:40 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=391495</guid><description>An attacker exploited a vulnerability in Optimizely&#8217;s web experimentation platform to plant malicious JavaScript on its customers&#8217; websites, the company has confirmed. Companies add Optimizely Web to their sites through a JavaScript snippet loaded from Optimizely&#8217;s servers. &#8220;Earlier today, Optimizely identified a security incident in which an unauthorized party exploited a vulnerability in Experimentation and used it to add malicious JavaScript to some customer projects. We&#8217;ve fixed the vulnerability and removed the injected code from &#8230; More &#8594;
-The post Malware spread through Optimizely hits 17...</description></item><item><title>Opinion pollster Ipsos 'fesses up to 'cybersecurity incident'</title><link>https://www.theregister.com/security/2026/11/17/opinion-pollster-ipsos-fesses-up-to-cybersecurity-incident/5310405</link><pubDate>Tue, 17 Nov 2026 12:44:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5310405</guid><description>Market research company brings in external specialists to grok cause and scope</description></item><item><title>New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels</title><link>https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html</link><pubDate>Tue, 17 Nov 2026 16:50:18 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html</guid><description>Government sectors in Asia and Africa have been targeted by an active cyber intrusion campaign that delivers to previously undocumented backdoors that leverage legitimate services like Microsoft&#8239;SharePoint and GitHub for command&#8209;and&#8209;control (C2).
-
-The activity has been codenamed Operation&#8239;ShadowCloud by Kaspersky. The Russian cybersecurity company said it identified the campaign in early 2026....</description></item><item><title>Hackers exploit Microsoft 365 outage to launch credential phishing campaign</title><link>https://www.csoonline.com/article/4249611/hackers-exploit-microsoft-365-outage-to-launch-credential-phishing-campaign-2.html</link><pubDate>Tue, 17 Nov 2026 11:10:22 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4249611/hackers-exploit-microsoft-365-outage-to-launch-credential-phishing-campaign-2.html</guid><description>
-
-
-
-
-Cybercriminals are exploiting genuine cloud service disruptions to make phishing attacks more convincing. Just a day after a prolonged outage disrupted several Microsoft services, including Outlook, Exchange Online, Teams and Copilot, Microsoft Threat Intelligence identified a coordinated, high-volume phishing campaign targeting organisations across multiple industry sectors.
-The attackers impersonated service notifications and sent emails disguised as legitimate Microsoft 365 service-health notifications. Claiming emails held during the outage would be permanently deleted within 24 hours...</description></item><item><title>Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks</title><link>https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html</link><pubDate>Tue, 17 Nov 2026 16:37:31 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html</guid><description>Apple on Monday introduced new controls that allow Mac users to give more granular access to data they give to apps, including those that use artificial intelligence (AI) agents.
-
-The changes, currently previewed in macOS 27.3 beta 2, relate to increased transparency and more options for two of its APIs: Device Control and Data Access, and Full Disk Access.
-
-"Before granting an app such...</description></item><item><title>The Super Intelligence Task Force should open the door to defenders</title><link>https://cyberscoop.com/super-intelligence-task-force-cybersecurity-defenders-op-ed/</link><pubDate>Tue, 17 Nov 2026 11:00:00 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91573</guid><description>Artificial intelligence models now find software vulnerabilities faster than organizations can fix them. In HackerOne&#8217;s platform data, the valid report backlog is up 131% over the last two years, and critical and high-severity findings are rising while remediation falls further behind. Finding flaws is no longer the hard part. The harder question will decide the [&#8230;]
-The post The Super Intelligence Task Force should open the door to defenders appeared first on CyberScoop....</description></item><item><title>A phishing page interested in MX records, (Tue, Nov 17th)</title><link>https://isc.sans.edu/diary/rss/33526</link><pubDate>Tue, 17 Nov 2026 10:56:38 GMT</pubDate><guid isPermaLink="false">https://isc.sans.edu/diary/rss/33526</guid><description>I&amp;#;x26;#;xe2;&amp;#;x26;#;x80;&amp;#;x26;#;x99;ve mentioned before in some of my diaries that it can be instructive to look at what appear to be &amp;#;x26;#;xe2;&amp;#;x26;#;x80;&amp;#;x26;#;x9c;generic&amp;#;x26;#;xe2;&amp;#;x26;#;x80;&amp;#;x26;#;x9d; phishing messages in detail from time to time, since some of them might prove not to be as generic as they initially appear. I came across a good example of this while going over phishing messages delivered to our handler inbox over the past few weeks, when a message that, at first glance, appeared to be a fairly ordinary attempt at stealing e-mail credentials turned out to...</description></item><item><title>Infoblox Confirms Supply Chain Breach After Attackers Access Sensitive Data</title><link>https://securityaffairs.com/203309/data-breach/infoblox-confirms-supply-chain-breach-after-attackers-access-sensitive-data.html</link><pubDate>Tue, 17 Nov 2026 10:54:35 +0000</pubDate><guid isPermaLink="false">https://securityaffairs.com/?p=203309</guid><description>A breach at an Infoblox supplier exposed customer network snapshots and employee data, highlighting the risks of trusted third-party access. Infoblox, one of the major players in cybersecurity and network infrastructure, is investigating a data breach after attackers gained access to internal company information through a compromised third-party provider. The incident is more serious than [&#8230;]...</description></item><item><title>Google spots the first hacker AI system that finds and exploits flaws autonomously</title><link>https://www.csoonline.com/article/4249595/google-spots-the-first-hacker-ai-system-that-finds-and-exploits-flaws-autonomously.html</link><pubDate>Tue, 17 Nov 2026 10:52:58 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4249595/google-spots-the-first-hacker-ai-system-that-finds-and-exploits-flaws-autonomously.html</guid><description>
-
-
-
-
-Google said it had identified a hacker-operated AI framework designed to discover software vulnerabilities and execute exploits without human intervention, marking the first time its researchers had observed such a system being used by threat actors.
-The findings, published in a report by Google Threat Intelligence Group (GTIG) and Mandiant, suggest that attackers are moving beyond using generative AI to assist individual tasks and are beginning to automate larger portions of cyberattacks.
-The system could give attackers a way to exploit publicly disclosed vulnerabilities, known as n-days...</description></item><item><title>Zero Trust Basics for Complex Modern Systems - Rob Allen - ASW #409</title><link>https://www.scworld.com/podcast-segment/15138-zero-trust-basics-for-complex-modern-systems-rob-allen-asw-409</link><pubDate>2026-11-17T05:00:00-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,883950</guid><description/></item><item><title>Uppmaning till &#246;kad vaksamhet efter flera fall av n&#228;tfiske</title><link>https://www.cert.se/2026/11/uppmanar-till-okad-vaksamhet-natfiske.html</link><pubDate>2026-11-17T10:00:00+01:00</pubDate><guid isPermaLink="false">https://www.cert.se/2026/11/uppmanar-till-okad-vaksamhet-natfiske.html</guid><description>Den nationella CSIRT-funktionen CERT-SE vid NCSC har den under den senaste tiden uppm&#228;rksammat ett flertal olika n&#228;tfiskekampanjer riktade mot verksamheter i Sverige. E-post och sidorna som mejlen l&#228;nkar till kan framst&#229; som trov&#228;rdiga och vi vill d&#228;rf&#246;r uppmana till &#246;kad vaksamhet.</description></item><item><title>A vulnpocalypse bug worthy of attention: Researchers disclose critical flaw in Java with help of AI</title><link>https://cyberscoop.com/java4shell-critical-java-flaw-openjdk/</link><pubDate>Tue, 17 Nov 2026 22:24:39 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91617</guid><description>Oracle shipped a patch this week for the flaw, which a short string of letters can trigger to corrupt memory in Java and hand attackers control of the servers running it.
+Conducted as a sort of proof-of-concept project in just four weeks, the work is significant in two ways. It serves as further independent validation of the cryptography that protects massive quantities of the world&#8217;s communications on platforms like the Signal app, Google Messages, and WhatsApp. And it demonstrates Google DeepMind&#8217;s formal ver...</description></item><item><title>Zero Trust Basics for Complex Modern Systems - Rob Allen - ASW #409</title><link>https://www.scworld.com/podcast-segment/15138-zero-trust-basics-for-complex-modern-systems-rob-allen-asw-409</link><pubDate>2026-11-17T05:00:00-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,883950</guid><description/></item><item><title>Uppmaning till &#246;kad vaksamhet efter flera fall av n&#228;tfiske</title><link>https://www.cert.se/2026/11/uppmanar-till-okad-vaksamhet-natfiske.html</link><pubDate>2026-11-17T10:00:00+01:00</pubDate><guid isPermaLink="false">https://www.cert.se/2026/11/uppmanar-till-okad-vaksamhet-natfiske.html</guid><description>Den nationella CSIRT-funktionen CERT-SE vid NCSC har den under den senaste tiden uppm&#228;rksammat ett flertal olika n&#228;tfiskekampanjer riktade mot verksamheter i Sverige. E-post och sidorna som mejlen l&#228;nkar till kan framst&#229; som trov&#228;rdiga och vi vill d&#228;rf&#246;r uppmana till &#246;kad vaksamhet.</description></item><item><title>A vulnpocalypse bug worthy of attention: Researchers disclose critical flaw in Java with help of AI</title><link>https://cyberscoop.com/java4shell-critical-java-flaw-openjdk/</link><pubDate>Tue, 17 Nov 2026 22:24:39 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91617</guid><description>Oracle shipped a patch this week for the flaw, which a short string of letters can trigger to corrupt memory in Java and hand attackers control of the servers running it.
 The post A vulnpocalypse bug worthy of attention: Researchers disclose critical flaw in Java with help of AI appeared first on CyberScoop.</description></item><item><title>Cascading Chaos, Banks, Microsoft, Airports, Optimizely, Comcast, and Aaran Leyland - SWN #634</title><link>https://www.scworld.com/podcast-segment/15336-cascading-chaos-banks-microsoft-airports-optimizely-comcast-and-aaran-leyland-swn-634</link><pubDate>2026-11-17T17:00:00-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,884173</guid><description/></item><item><title>Google joins the tech outage trend by announcing it&#8217;s not having one</title><link>https://techcrunch.com/2026/11/17/google-joins-the-tech-outage-trend-by-announcing-its-not-having-one/</link><pubDate>Tue, 17 Nov 2026 21:34:50 +0000</pubDate><guid isPermaLink="false">https://techcrunch.com/?p=3189743</guid><description>With tech outages seemingly everywhere, Google took the unusual step of announcing that Gmail is working just fine, actually.</description></item><item><title>Critical MSP ScreenConnect bug exploits the technician&#8217;s computer</title><link>https://www.scworld.com/news/critical-msp-screenconnect-bug-exploits-the-technicians-computer</link><pubDate>2026-11-17T16:34:18-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954682</guid><description>Attackers exploit a critical ScreenConnect flaw to target MSP technicians, risking downstream clients.</description></item><item><title>Website management platform Optimizely confirms hackers put malicious code into customer sites</title><link>https://therecord.media/optimizely-malicious-code-customer-sites</link><pubDate>Tue, 17 Nov 2026 21:20:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/optimizely-malicious-code-customer-sites</guid><description>Researchers said they found malicious JavaScript code on 178 different widely visited websites run through the Optimizely Web experimentation platform. The company confirmed the breach.</description></item><item><title>GSA says post-quantum work on PIV cards shows new encryption can work on old tech</title><link>https://cyberscoop.com/gsa-post-quantum-encryption-piv-cards/</link><pubDate>Tue, 17 Nov 2026 21:19:45 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91606</guid><description>Agency leaders and federal contractors are mulling over how to best adapt the new protections to older, legacy technology and address gaps in visibility over federal encryption protocols.
 The post GSA says post-quantum work on PIV cards shows new encryption can work on old tech appeared first on CyberScoop.</description></item><item><title>How CISA is prioritizing companies for talks about security improvements</title><link>https://cyberscoop.com/cisa-100-critical-infrastructure-companies-fed-talks/</link><pubDate>Tue, 17 Nov 2026 20:52:59 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91602</guid><description> CISA acting director Nick Andersen made his remarks after speaking at FedTalks, presented by FedScoop.
 The post How CISA is prioritizing companies for talks about security improvements appeared first on CyberScoop.</description></item><item><title>Apple Services Disrupted as NSA Network Goes Down and Equinor Faces Cyberattack</title><link>https://securityaffairs.com/203354/security/apple-outages-add-to-growing-concerns-over-technology-service-disruptions.html</link><pubDate>Tue, 17 Nov 2026 20:52:24 +0000</pubDate><guid isPermaLink="false">https://securityaffairs.com/?p=203354</guid><description>Apple and NSA services faced outages as Equinor reported a cyberattack, highlighting the risks facing increasingly connected infrastructure. Apple customers faced widespread service problems on November 17, with issues affecting iCloud, the App Store, Apple Music and AppleCare on Device. The disruption came after a week of technical failures involving major technology companies, banking services [&#8230;]...</description></item><item><title>Apple updates macos security to address risks from ai agents</title><link>https://www.scworld.com/brief/apple-updates-macos-security-to-address-risks-from-ai-agents</link><pubDate>2026-11-17T15:45:48-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954602</guid><description>As outlined in TechCrunch, Apple has introduced significant security updates to its macOS platform to mitigate risks associated with the rise of artificial intelligence agents.</description></item><item><title>Sweden privacy regulator challenges proposed facial biometric database</title><link>https://www.scworld.com/brief/sweden-privacy-regulator-challenges-proposed-facial-biometric-database</link><pubDate>2026-11-17T15:43:38-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954598</guid><description>As outlined in Biometric Update, the Swedish privacy regulator, Integritetsskyddsmyndigheten, has formally rejected a government proposal to establish a centralized register for facial biometric data linked to national identity cards and passports.</description></item><item><title>European Parliament seeks fundamental rights protections against deepfakes</title><link>https://www.scworld.com/brief/european-parliament-seeks-fundamental-rights-protections-against-deepfakes</link><pubDate>2026-11-17T15:41:28-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954597</guid><description>Deepfakes have emerged as a significant challenge to global institutional integrity and individual rights, prompting the European Parliament to adopt a resolution aimed at curbing the misuse of AI-generated media, according to a recent report by Biometric Update.</description></item><item><title>What Uber's breach notice says about giving data to AI vendors</title><link>https://www.scworld.com/perspective/what-ubers-breach-notice-says-about-giving-data-to-ai-vendors</link><pubDate>2026-11-17T15:33:35-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954687</guid><description>Uber's data breach exposes the risks of vendor credentials and sensitive data shared with AI platforms.</description></item><item><title>Cyberattack or no, parade of tech outages highlight need for resilient systems, CISA acting director says</title><link>https://cyberscoop.com/cisa-nick-andersen-cyber-resilience-outages/</link><pubDate>Tue, 17 Nov 2026 19:58:05 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=91598</guid><description>Nick Andersen said the AI-fueled &#8220;vulnpocalypse&#8221; might have overshadowed the need to focus on withstanding all sorts of tech issues.
 The post Cyberattack or no, parade of tech outages highlight need for resilient systems, CISA acting director says appeared first on CyberScoop.</description></item><item><title>Chrome for Android Update</title><link>http://chromereleases.googleblog.com/2026/11/chrome-for-android-update_0281314271.html</link><pubDate>2026-11-17T11:57:34.246-08:00</pubDate><guid isPermaLink="false">tag:blogger.com,1999:blog-8982037438137564684.post-5544594223631984706</guid><description>&#160; &#160; &#160; &#160;Hi, everyone! We've just released Chrome 158 (158.0.8127.42) for Android. It'll become available on Google Play over the next few days.&#160;This release includes stability and performance improvements. You can see a full list of the changes in the Git log. If you find a new issue, please let us know by filing a bug.Android releases contain the same security fixes as their corresponding Desktop releases (Windows &amp; Mac: 158.0.8127.36 /.37 Linux: 158.0.8127.36 ) unless otherwise noted.Krishna GovindGoogle Chrome...</description></item><item><title>Gemini test proves once again that amoral AI agents will do almost anything if told &#8216;NEVER give up&#8217;</title><link>https://www.theregister.com/security/2026/11/17/gemini-test-proves-once-again-that-amoral-ai-agents-will-do-almost-anything-if-told-never-give-up/5310574</link><pubDate>Tue, 17 Nov 2026 20:52:57 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5310574</guid><description>If you design a test to find misalignment, you will find misalignment</description></item><item><title>How to Tell If It&#8217;s a Cyberattack or Just an Outage</title><link>https://www.wired.com/story/how-to-tell-if-its-a-cyberattack-or-just-an-outage/</link><pubDate>Tue, 17 Nov 2026 19:40:57 +0000</pubDate><guid isPermaLink="false">6afb8c33a996ac633851f2e4</guid><description>Email, flights, banks; network failures are piling up. Here&#8217;s how WIRED investigates if they&#8217;re the result of hacker mayhem. (Hint: usually not.)</description></item><item><title>Researchers Claim Two RCE Exploits That Bypass Telegram&#8217;s New Android Defenses</title><link>https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html</link><pubDate>Wed, 18 Nov 2026 01:04:20 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html</guid><description>A malicious widget can bypass the security filter that Telegram added to its Android app last week and run code outside it, according to NebuSec, a security company.
 
 Widgets are small interactive blocks that bots send inside chat messages, and their JavaScript runs on the user's phone. The researchers ran their demonstration on a Telegram test server, because only approved bots can send...</description></item><item><title>Stable Channel Update for Desktop</title><link>http://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html</link><pubDate>2026-11-17T11:12:07.339-08:00</pubDate><guid isPermaLink="false">tag:blogger.com,1999:blog-8982037438137564684.post-450836176272230156</guid><description>&#160;The Chrome team is delighted to announce the promotion of Chrome 158 to the stable channel for Windows, Mac and Linux. This will roll out over the coming days/weeks.Chrome 158.0.8127.36 (Linux)&#160;158.0.8127.36/.37&#160;Windows/Mac contains a number of fixes and improvements -- a list of changes is available in the log. Watch out for upcoming Chrome and Chromium blog posts about new features and big efforts delivered in 158Security Fixes and RewardsNote: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug...</description></item><item><title>Fireworks AI Breach Exposes Uber Data and Highlights Supply Chain Risks</title><link>https://securityaffairs.com/203339/data-breach/fireworks-ai-breach-exposes-uber-data-and-highlights-supply-chain-risks.html</link><pubDate>Tue, 17 Nov 2026 19:11:20 +0000</pubDate><guid isPermaLink="false">https://securityaffairs.com/?p=203339</guid><description>Hackers used compromised Fireworks AI credentials to steal personal data and driver&#8217;s license information belonging to nearly 150,000 Uber users. Uber is notifying nearly 150,000 people after attackers used compromised credentials belonging to one of its technology providers to access personal information stored in the company&#8217;s external environment. &#8220;On October 9, 2026, a service provider [&#8230;]...</description></item><item><title>Kazakh ransomware hacking suspect extradited from Italy</title><link>https://therecord.media/kazakh-suspected-extradited-charges-8-digits-team-inc-lynx</link><pubDate>Tue, 17 Nov 2026 19:09:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/kazakh-suspected-extradited-charges-8-digits-team-inc-lynx</guid><description>The U.S. accused Roman Khlynovskiy of participating in ransomware attacks against healthcare organizations, schools and companies as part of the "8 Digits Team" connected with INC and Lynx.</description></item><item><title>Chinese state group developing automated attack tool for cyber espionage, Google says</title><link>https://therecord.media/chinese-state-group-developing-automated-attack-tool-espionage</link><pubDate>Tue, 17 Nov 2026 18:50:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/chinese-state-group-developing-automated-attack-tool-espionage</guid><description>Google released its latest AI Threat Tracker report on Monday, writing that threat actors are rapidly evolving their use of artificial intelligence in attacks &#8212; now leaning more heavily on autonomous multi-agent offensive frameworks like Artex, CAIRN, CyberStrikeAI and PentAGI to execute multi-stage intrusions at greater operational velocity.</description></item><item><title>IE: Suspected data breach at 43 credit unions could affect hundreds of thousands of members</title><link>https://databreaches.net/2026/11/17/ie-suspected-data-breach-at-43-credit-unions-could-affect-hundreds-of-thousands-of-members/</link><pubDate>Tue, 17 Nov 2026 18:28:55 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130553</guid><description>The Irish Times reports: A possible data breach impacting more than 40 credit unions around the country has been described as &#8220;deeply concerning&#8221; by the T&#225;naiste and Minister for Finance, Simon Harris. The affected credit unions were contacted about the potential data breach earlier this week by Belfast-based IT company Wellington IT. It is understood......</description></item><item><title>AI Framework Autonomously Weaponized Flaws in Real Attacks, Google Says</title><link>https://www.securityweek.com/ai-framework-autonomously-weaponized-flaws-in-real-attacks-google-says/</link><pubDate>Tue, 17 Nov 2026 18:16:17 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50868</guid><description>Threat actors are deploying multi-agent offensive frameworks to increase the velocity of multi-stage intrusions.
-The post AI Framework Autonomously Weaponized Flaws in Real Attacks, Google Says appeared first on SecurityWeek.</description></item><item><title>Proton&#8217;s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop</title><link>https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/</link><pubDate>Tue, 17 Nov 2026 17:32:25 +0000</pubDate><guid isPermaLink="false">https://techcrunch.com/?p=3189535</guid><description>Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access.</description></item><item><title>California fines Hertz $1.5 million for breaking state data privacy law</title><link>https://therecord.media/california-fines-hertz-state-data-privacy-law</link><pubDate>Tue, 17 Nov 2026 17:13:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/california-fines-hertz-state-data-privacy-law</guid><description>Hertz agreed to the fine and said it would change its business practices, according to a court filing shared by the regulator, the California Privacy Protection Agency (CPPA).</description></item><item><title>How TRUST#GRAFT uses a WordPress admin session to install a backdoor</title><link>https://www.scworld.com/perspective/how-trustgraft-uses-a-wordpress-admin-session-to-install-a-backdoor</link><pubDate>2026-11-17T12:07:39-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954663</guid><description>Here's some insight into ways teams can mitigate this growing attack vector on WordPress sites. </description></item><item><title>Extended Stable Update for Desktop</title><link>http://chromereleases.googleblog.com/2026/11/extended-stable-update-for-desktop_01061812727.html</link><pubDate>2026-11-17T09:01:33.196-08:00</pubDate><guid isPermaLink="false">tag:blogger.com,1999:blog-8982037438137564684.post-571569489932135907</guid><description>The Extended Stable channel has been updated to 156.0.8078.108/.109 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log.Security FixesNote: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug exists in a third party library that other projects similarly depend on, but haven&#8217;t yet fixed.This update includes 79 security fixes. Please see the Chrome Security Page for more information.[572193211] Critical CVE-2026-118331[5748...</description></item><item><title>Highly classified NSA communications network is down &#8212; CNN sources</title><link>https://databreaches.net/2026/11/17/highly-classified-nsa-communications-network-is-down-cnn-sources/</link><pubDate>Tue, 17 Nov 2026 16:23:18 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130549</guid><description>CNN is reporting that the highly classified &#8204;network that &#8204;the US National Security &#8203;Agency (NSA) uses for its internal communications is down. This is a developing story, and the NSA&#8217;s preliminary statement says there is no evidence that this was related to a cyberattack.</description></item><item><title>NSA Net, agency&#8217;s classified internal network, faces unspecified disruptions</title><link>https://therecord.media/nsa-net-disruptions</link><pubDate>Tue, 17 Nov 2026 16:21:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/nsa-net-disruptions</guid><description>The NSA has ordered staggered arrivals at its headquarters at Fort Meade, Maryland, as technicians work to fully restore the classified internal network NSA Net.</description></item><item><title>Hackers smash 'n' grab AI vendor: Take  off with license data of Uber drivers</title><link>https://www.theregister.com/security/2026/11/17/hackers-smash-n-grab-ai-vendor-take-off-with-license-data-of-uber-drivers/5310464</link><pubDate>Tue, 17 Nov 2026 17:15:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5310464</guid><description>Ride-hailing biz says stolen credentials allowed crooks to help themselves to driver's license data</description></item><item><title>Healthcare firms fail to monitor AI tools as shadow AI leads to breaches</title><link>https://www.cybersecuritydive.com/news/healthcare-ai-cybersecurity-monitoring/874902/</link><pubDate>Tue, 17 Nov 2026 11:03:24 -0500</pubDate><guid isPermaLink="false">https://www.cybersecuritydive.com/news/healthcare-ai-cybersecurity-monitoring/874902/</guid><description>The industry is embracing new technology, but security teams are stretched too thin to monitor it all.</description></item><item><title>CVE-2026-108440 Microsoft Office Word Remote Code Execution Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108440</link><pubDate>Tue, 17 Nov 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-108440</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-88208 Microsoft Office SharePoint Spoofing Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88208</link><pubDate>Tue, 17 Nov 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-88208</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-70278 Microsoft Windows Media Foundation Elevation of Privilege Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70278</link><pubDate>Tue, 17 Nov 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-70278</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-78524 Microsoft Office Remote Code Execution Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78524</link><pubDate>Tue, 17 Nov 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-78524</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-40400 Windows PowerShell Remote Code Execution Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40400</link><pubDate>Tue, 17 Nov 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-40400</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>Critical flaw in ScreenConnect exploited to run malicious files on MSP technician accounts</title><link>https://www.cybersecuritydive.com/news/critical-flaw-screenconnect-malicious-files-msp/874900/</link><pubDate>Tue, 17 Nov 2026 10:58:03 -0500</pubDate><guid isPermaLink="false">https://www.cybersecuritydive.com/news/critical-flaw-screenconnect-malicious-files-msp/874900/</guid><description>Almost 690,000 file transfer requests were made in less than a month, according to security researchers.</description></item><item><title>Anthropic Cuts Disclosure Deadline to 30 Days For Serious Bugs</title><link>https://www.infosecurity-magazine.com/news/anthropic-disclosure-deadline-30/</link><pubDate>Tue, 17 Nov 2026 15:30:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/anthropic-disclosure-deadline-30/</guid><description>Anthropic will publish serious flaws found by its AI models 30 days after reporting them</description></item><item><title>Windows 11 previews remote padlock only IT can open</title><link>https://www.theregister.com/os-platforms/2026/11/17/windows-11-previews-remote-padlock-only-it-can-open/5310402</link><pubDate>Tue, 17 Nov 2026 16:29:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5310402</guid><description>Intune feature blocks normal sign-ins without wiping data, while another test build drops Offline Maps settings</description></item><item><title>Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges</title><link>https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html</link><pubDate>Tue, 17 Nov 2026 20:47:36 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html</guid><description>Oracle is preparing to release security patches for 11 vulnerabilities in Java SE on Tuesday, November 17, 2026, all of which may be exploited remotely without authentication, as separate reports warn of a potentially critical remote code execution (RCE) flaw affecting OpenJDK.
-
-The 11 vulnerabilities carry a maximum CVSS 3.1 severity score of 8.1, according to Oracle's advance security notice....</description></item><item><title>Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers</title><link>https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html</link><pubDate>Tue, 17 Nov 2026 20:47:28 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html</guid><description>Artificial intelligence (AI), blockchain, and logistics sectors across Europe and the U.S. have emerged as the target of a large-scale, industrialized campaign dubbed Trigram.
-
-"Trigram is a large-scale campaign that impersonates about 50 brands in the blockchain and AI sectors, to trick developers into executing an infostealer themselves," Stormshield said in a deep-dive technical report...</description></item><item><title>&#8203;Cyberattack on Japan&#8217;s Fugaku Supercomputer Puts Data of 4,597 Users at Risk</title><link>https://databreaches.net/2026/11/17/cyberattack-on-japans-fugaku-supercomputer-puts-data-of-4597-users-at-risk/</link><pubDate>Tue, 17 Nov 2026 15:13:38 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130545</guid><description>Rajesh Rai reports: A cyberattack involving unauthorized access to the operating system of Japan&#8217;s flagship Fugaku supercomputer has raised concerns that personal information and sensitive research data belonging to 4,597 users may have been compromised. Following the breach, Japan&#8217;s state-backed research institute Riken temporarily suspended operations of the supercomputer while investigators work to determine when......</description></item><item><title>MA: Andover Withholds Cyberattack Alerts, Four Internal Reviews</title><link>https://databreaches.net/2026/11/17/ma-andover-withholds-cyberattack-alerts-four-internal-reviews/</link><pubDate>Tue, 17 Nov 2026 14:57:59 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=130543</guid><description>Dave Copeland reports: The Town of Andover has identified approximately 13 alerts, notifications or incident tickets associated with the August cyberattack but is withholding all of them while its investigation continues. A Nov. 16 response to an Andover News public records request also disclosed six relevant email chains and four draft reports reviewing the Town&#8217;s......</description></item><item><title>Market Research Giant Ipsos Investigating Breach of Internal System</title><link>https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/</link><pubDate>Tue, 17 Nov 2026 14:55:30 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50862</guid><description>The company made the incident public on Monday, November 16, five days after filing a complaint with authorities.
-The post Market Research Giant Ipsos Investigating Breach of Internal System&#160; appeared first on SecurityWeek.</description></item><item><title>Fridge Controller Attacks: Researchers Find Six Zero-Days in an Hour</title><link>https://securityaffairs.com/203324/security/fridge-controller-attacks-researchers-find-six-zero-days-in-an-hour.html</link><pubDate>Tue, 17 Nov 2026 14:41:36 +0000</pubDate><guid isPermaLink="false">https://securityaffairs.com/?p=203324</guid><description>Midnight Blue found six unpatched remote takeover flaws in Danfoss AK-SM800A controllers in under an hour. Agencies agree: take them off the internet. Since 11 October, attackers have been hitting internet-exposed fridge controllers from Danfoss and Copeland across Europe, starting in France. They triggered defrost cycles, spoiled food worth tens of millions of euros and [&#8230;]...</description></item><item><title>COLD RELIC: A Case Study in Impersonation and Compromise</title><link>https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/</link><pubDate>Tue, 17 Nov 2026 14:00:00 +0000</pubDate><guid isPermaLink="false">https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/</guid><description>Written by: Josh Murchie, John Wolfram, Joseph Spero, Peter Ukhanov, Fernando Tomlinson, Jr., Wesley Shields
-
-Introduction&#160;
-Over the past year, Mandiant has responded to a series of linked intrusions demonstrating how Russian cyber espionage group COLD RELIC (formerly tracked as COLDRIVER and UNC4057; also known as Star Blizzard, Callisto, and Gossamer Bear) turns a single cloud compromise into a springboard for ongoing third party compromise and espionage. Most recently, Mandiant investigated a 2026 compromise at a US-based organization where COLD RELIC directly weaponized data, the corporate...</description></item><item><title>Siemens ROS#</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25806</guid><description>View CSAF
-Summary
-ROS# before version 2.3.1 contains a code injection vulnerability that could allow an attacker that is able to pass a crafted message definition file to the user to inject arbitrary code into the generated program. Siemens has released a new version for ROS# and recommends to update to the latest version.
-The following versions of Siemens ROS# are affected:
-
-ROS# vers:intdot/&lt;2.3.1 (CVE-2026-109097)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 8.2
-Siemens
-ROS#
-
-
-
-
-
-
-1 Vulnerability
-
-
-
-
-Improper Control of Generation of Code ('Code Injection')
-
-
-
-
-Background
-
-Critical Infrastructure Sect...</description></item><item><title>Dorsett Controls InfoScan</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25801</guid><description>View CSAF
-Summary
-Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications.
-The following versions of Dorsett Controls InfoScan are affected:
-
-InfoScan &lt;=1.45.0 (CVE-2026-117659, CVE-2026-120157, CVE-2026-120255, CVE-2026-120260, CVE-2026-120271, CVE-2026-120298)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 8.1
-Dorsett Controls
-InfoScan
-
-
-
-
-
-
-5 Vulnerabilities
-
-
-
-
-Improper Certificate Validation, Exposure of Sensitive Syste...</description></item><item><title>Siemens Mendix Studio Pro</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25805</guid><description>View CSAF
-Summary
-Mendix Studio Pro contains multiple vulnerabilities in the MCP Server, that could allow an attacker with network access to interact with the server remotely or trick a user's browser into sending unauthorized requests, potentially leading to unauthorized data access, tool execution, or system compromise. Siemens has released new versions for the affected products and recommends to update to the latest versions.
-The following versions of Siemens Mendix Studio Pro are affected:
-
-Mendix Studio Pro 11 vers:intdot/&gt;=11.15.0|&lt;11.16.0 (CVE-2026-112136, CVE-2026-112137)
-Mendix Studio...</description></item><item><title>Siemens .NET Client Library for SIMATIC S7 Webserver API</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25802</guid><description>View CSAF
-Summary
-.NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version.
-The following versions of Siemens .NET Client Library for SIMATIC S7 Webserver API are affected:
-
-.NET Client Library for SIMATIC S7 Webserver API vers:intdot/&lt;3.3.61, vers:intdot/&lt;3.3.62 (CVE-2026-85114, CVE-2026-85115)
-
-
-
-
-
-CVSS
-Vendo...</description></item><item><title>Critical Java Vulnerability Requires Immediate Patching</title><link>https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25817</guid><description>Purpose
-CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938. This critical memory-corruption vulnerability, known as &#8220;Java4Shell,&#8221; affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Java Development Kit (JDK). Specially crafted Base64 input could crash the JVM and allow for unauthenticated remote code execution.
-Actions to take
-CISA urges organizations to take the following actions:
-
-Identify affected Java installations. Review your software inventory for JDKs and Java runtimes, i...</description></item><item><title>Siemens Industrial Software Products</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25804</guid><description>View CSAF
-Summary
-On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as "Node2Shell" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Please also have a look on following Software Field Bulletins: Teamcenter: https://support.sw.siemens.com/en-US/knowledge-base/PL8869204 Polar...</description></item><item><title>Siemens Simcenter Femap</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25810</guid><description>View CSAF
-Summary
-Simcenter Femap is affected by an out of bounds read vulnerability that could be triggered when the application reads files in X_T format. This could allow an attacker to crash the application or execute arbitrary code. Siemens has released a new version for Simcenter Femap and recommends to update to the latest version.
-The following versions of Siemens Simcenter Femap are affected:
-
-Simcenter Femap vers:intdot/&lt;2606.0002 (CVE-2026-64629)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 7.8
-Siemens
-Simcenter Femap
-
-
-
-
-
-
-1 Vulnerability
-
-
-
-
-Out-of-bounds Read
-
-
-
-
-Background
-
-Critical Infras...</description></item><item><title>Siemens SIMATIC</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25808</guid><description>View CSAF
-Summary
-The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.
-The following versions of Siemens SIMATIC are affected:
-
-SIMATIC BATCH V9.1 vers:all/* (CVE-2026-58114)
-SIMATIC Information Server 2020 vers:all/* (CVE-2026-58114)
-SIMATIC Information Server 2022 vers:all/* (CVE-2026-58114)
-SIMATIC PCS 7 V9....</description></item><item><title>Siemens Industrial Automation Software Products</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25803</guid><description>View CSAF
-Summary
-On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as "Node2Shell" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens products. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and...</description></item><item><title>Siemens RUGGEDCOM APE1808</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25807</guid><description>View CSAF
-Summary
-Fortinet has published information on a Double Free vulnerability in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to update Fortigate NGFW to V7.6.9 or later following the secure update recommendation procedure. Contact customer support to receive detailed information
-The following versions of Siemens RUGGEDCOM APE1808 are affected:
-
-RUGGEDCOM APE1808 vers:all/* (CVE-2026-106175)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 2.3
-Siemens
-RUGGEDCOM APE1808
-
-
-
-
-
-
-1 Vulnerability
-
-
-
-
-Double Free
-
-
-
-
-Background
-
-Critical Infrastructure Sectors: Crit...</description></item><item><title>Siemens SIMATIC WinCC</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25809</guid><description>View CSAF
-Summary
-Graphics Designer of SIMATIC WinCC before V8.2 contains an implicit active content execution vulnerability upon opening files, which could allow an attacker to cause arbitrary code execution on the device. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.
-The following versions of Siemens SIMATIC WinCC are affected:
-
-SIMATIC WinCC V7.5 vers:all/* (CVE-2026-59082)
-SIMATIC WinCC V8.0 vers:all/* (CVE-2026-59082)
-SIMATIC WinCC V8.1 vers:all/* (CVE-2026-59082)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 7.8
-Siemens
-SIMATIC ...</description></item><item><title>CISA Adds One Known Exploited Vulnerability to Catalog</title><link>https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25816</guid><description>CISA has added one new vulnerability to its&#160;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
-
-CVE-2026-115731 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability
-
-This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.
-Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KE...</description></item><item><title>Siemens meta-iot2050</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-11</link><pubDate>Tue, 17 Nov 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25811</guid><description>View CSAF
-Summary
-meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitrary commands run as root. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.
-The following versions of Siemens meta-iot2050 are affected:
-
-meta-iot2050 vers:intdot/&gt;=01.03.01 (CVE-2026-109830)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 7.3
-Siemens
-meta-iot2050
-
-
-
-
-
-
-1 Vulnerability
-
-
-
-
-Improper Neut...</description></item><item><title>Oracle reveals fix-this-ASAP-grade Java4Shell bug that allows attacks on many third-party apps</title><link>https://www.theregister.com/security/2026/11/18/oracle-reveals-fix-this-asap-grade-java4shell-bug-that-allows-attacks-on-many-third-party-apps/5310661</link><pubDate>Wed, 18 Nov 2026 05:33:05 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5310661</guid><description>Attackers can crash the JVM or achieve unauthenticated RCE</description></item><item><title>Attackers Used Optimizely to A/B Test Malware on Top Websites</title><link>https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/</link><pubDate>Wed, 18 Nov 2026 02:52:04 +0000</pubDate><guid isPermaLink="false">https://krebsonsecurity.com/?p=74672</guid><description>At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN,&#160;Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content....</description></item><item><title>Classified Communications Network at the National Security Agency Goes Down, Defense Official Says</title><link>https://www.securityweek.com/classified-communications-network-at-the-national-security-agency-goes-down-defense-official-says/</link><pubDate>Wed, 18 Nov 2026 02:15:07 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50872</guid><description>The problem disrupted the operations of NSANet, a classified internal network used by employees of the agency.
+The post AI Framework Autonomously Weaponized Flaws in Real Attacks, Google Says appeared first on SecurityWeek.</description></item><item><title>Proton&#8217;s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop</title><link>https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/</link><pubDate>Tue, 17 Nov 2026 17:32:25 +0000</pubDate><guid isPermaLink="false">https://techcrunch.com/?p=3189535</guid><description>Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access.</description></item><item><title>California fines Hertz $1.5 million for breaking state data privacy law</title><link>https://therecord.media/california-fines-hertz-state-data-privacy-law</link><pubDate>Tue, 17 Nov 2026 17:13:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/california-fines-hertz-state-data-privacy-law</guid><description>Hertz agreed to the fine and said it would change its business practices, according to a court filing shared by the regulator, the California Privacy Protection Agency (CPPA).</description></item><item><title>How TRUST#GRAFT uses a WordPress admin session to install a backdoor</title><link>https://www.scworld.com/perspective/how-trustgraft-uses-a-wordpress-admin-session-to-install-a-backdoor</link><pubDate>2026-11-17T12:07:39-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,954663</guid><description>Here's some insight into ways teams can mitigate this growing attack vector on WordPress sites. </description></item><item><title>Extended Stable Update for Desktop</title><link>http://chromereleases.googleblog.com/2026/11/extended-stable-update-for-desktop_01061812727.html</link><pubDate>2026-11-17T09:01:33.196-08:00</pubDate><guid isPermaLink="false">tag:blogger.com,1999:blog-8982037438137564684.post-571569489932135907</guid><description>The Extended Stable channel has been updated to 156.0.8078.108/.109 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log.Security FixesNote: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug exists in a third party library that other projects similarly depend on, but haven&#8217;t yet fixed.This update includes 79 security fixes. Please see the Chrome Security Page for more information.[572193211] Critical CVE-2026-118331[5748...</description></item><item><title>Oracle reveals fix-this-ASAP-grade Java4Shell bug that allows attacks on many third-party apps</title><link>https://www.theregister.com/security/2026/11/18/oracle-reveals-fix-this-asap-grade-java4shell-bug-that-allows-attacks-on-many-third-party-apps/5310661</link><pubDate>Wed, 18 Nov 2026 05:33:05 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5310661</guid><description>Attackers can crash the JVM or achieve unauthenticated RCE</description></item><item><title>Attackers Used Optimizely to A/B Test Malware on Top Websites</title><link>https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/</link><pubDate>Wed, 18 Nov 2026 02:52:04 +0000</pubDate><guid isPermaLink="false">https://krebsonsecurity.com/?p=74672</guid><description>At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN,&#160;Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content....</description></item><item><title>Classified Communications Network at the National Security Agency Goes Down, Defense Official Says</title><link>https://www.securityweek.com/classified-communications-network-at-the-national-security-agency-goes-down-defense-official-says/</link><pubDate>Wed, 18 Nov 2026 02:15:07 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=50872</guid><description>The problem disrupted the operations of NSANet, a classified internal network used by employees of the agency.
 The post Classified Communications Network at the National Security Agency Goes Down, Defense Official Says appeared first on SecurityWeek.</description></item><item><title>ISC Stormcast For Wednesday, November 18th, 2026 https://isc.sans.edu/podcastdetail/10184, (Wed, Nov 18th)</title><link>https://isc.sans.edu/diary/rss/33528</link><pubDate>Wed, 18 Nov 2026 02:00:03 GMT</pubDate><guid isPermaLink="false">https://isc.sans.edu/diary/rss/33528</guid><description>(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.</description></item><item><title>Optimizely confirms massive cyberattack on customer websites injected stealer malware</title><link>https://www.csoonline.com/article/4249925/optimizely-confirms-massive-cyberattack-on-customer-websites-injected-stealer-malware.html</link><pubDate>Wed, 18 Nov 2026 01:22:59 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4249925/optimizely-confirms-massive-cyberattack-on-customer-websites-injected-stealer-malware.html</guid><description>
 
 
@@ -6053,5 +5752,528 @@ Patches for the vulnerability...</description></item><item><title>Redis recoveri
 deeply nested media capability strings. A remote attacker could
 possibly use this issue to cause an application to crash if it
 processed specially crafted network data, resulting in a denial of
-service.</description></item></channel>
+service.</description></item><item><title>Hackers breach DOJ emergency alert system with NemesIIS exploit</title><link>https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/</link><pubDate>Thu, 17 Dec 2026 11:44:00 -0500</pubDate><guid isPermaLink="false">https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/</guid><description>The department said it disconnected the &#8220;legacy system&#8221; but insisted no services were significantly disrupted.</description></item><item><title>Who owns a detection rule after its author leaves?</title><link>https://www.scworld.com/tech-explainer/who-owns-a-detection-rule-after-its-author-leaves</link><pubDate>2026-12-17T11:40:56-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,960083</guid><description></description></item><item><title>Broadcom updates TrueSource to enhance open-source security</title><link>https://www.scworld.com/brief/broadcom-updates-truesource-to-enhance-open-source-security</link><pubDate>2026-12-17T11:30:04-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,959942</guid><description>As noted by SDx Central, Broadcom is expanding its TrueSource product line to provide continuous security for diverse open-source software platforms.</description></item><item><title>Accenture acquires Montreal-based identity management firm indigo consulting</title><link>https://www.scworld.com/brief/accenture-acquires-montreal-based-identity-management-firm-indigo-consulting</link><pubDate>2026-12-17T11:28:20-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,959941</guid><description>Accenture has expanded its Canadian cybersecurity footprint by acquiring Montreal-based identity and access management specialist Indigo Consulting, with further coverage provided by Biometric Update.</description></item><item><title>What modern data sprawl costs the business</title><link>https://www.scworld.com/executive-decision-guide/what-modern-data-sprawl-costs-the-business</link><pubDate>2026-12-17T11:24:26-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,960084</guid><description></description></item><item><title>CISA adds VMware and ONLYOFFICE vulnerabilities to exploited catalog</title><link>https://www.scworld.com/brief/cisa-adds-vmware-and-onlyoffice-vulnerabilities-to-exploited-catalog</link><pubDate>2026-12-17T11:10:04-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,959938</guid><description>The Cybersecurity and Infrastructure Security Agency has added two critical vulnerabilities affecting VMware vCenter Server and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities catalog, as first reported by Security Affairs.</description></item><item><title>Cybersecurity returns to top spot on state CIO priority list</title><link>https://www.scworld.com/brief/cybersecurity-returns-to-top-spot-on-state-cio-priority-list</link><pubDate>2026-12-17T11:07:09-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,959937</guid><description>Coverage from Statescoop indicates that cybersecurity and risk management have reclaimed the top position on the National Association of State Chief Information Officers annual list of technology priorities for 2027.</description></item><item><title>Resy investigates suspicious activity following major service outage</title><link>https://www.scworld.com/brief/resy-investigates-suspicious-activity-following-major-service-outage</link><pubDate>2026-12-17T11:03:39-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,959936</guid><description>Resy is currently investigating suspicious activity that caused a significant service outage across its restaurant booking platform, as first reported by Bleeping Computer.</description></item><item><title>CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500</link><pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-109500</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054</link><pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-110054</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720</link><pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-112720</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-119987 Microsoft Windows App Store Elevation of Privilege Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987</link><pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-119987</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>CVE-2026-118732 Microsoft Office Excel Remote Code Execution Vulnerability</title><link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732</link><pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate><guid isPermaLink="false">CVE-2026-118732</guid><description>Updated an acknowledgement. This is an informational change only.</description></item><item><title>Visa, Fiserv react to cyberthreats</title><link>https://www.cybersecuritydive.com/news/visa-fiserv-react-to-cyberthreats/877285/</link><pubDate>Thu, 17 Dec 2026 11:00:00 -0500</pubDate><guid isPermaLink="false">https://www.cybersecuritydive.com/news/visa-fiserv-react-to-cyberthreats/877285/</guid><description>The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.</description></item><item><title>Elastio launches AI-driven platform to detect hidden ransomware threats</title><link>https://www.scworld.com/brief/elastio-launches-ai-driven-platform-to-detect-hidden-ransomware-threats</link><pubDate>2026-12-17T10:59:18-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,959935</guid><description>Elastio Software Inc. has introduced Elastio Pursuit, a new security offering that utilizes artificial intelligence agents to identify if attackers have breached critical systems, according to a recent report by Silicon Angle.</description></item><item><title>Risk advisory: negotiated is not migrated</title><link>https://www.scworld.com/risk-advisory/risk-advisory-negotiated-is-not-migrated</link><pubDate>2026-12-17T10:57:36-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,960085</guid><description></description></item><item><title>Cisco warns of active exploitation in secure firewall software</title><link>https://www.scworld.com/brief/cisco-warns-of-active-exploitation-in-secure-firewall-software</link><pubDate>2026-12-17T10:56:26-05:00</pubDate><guid isPermaLink="false">tag:www.scworld.com:post,959933</guid><description>As noted by The Hacker News, Cisco has issued a warning regarding a critical vulnerability in its Secure Firewall ASA and FTD software that is currently being exploited in the wild.</description></item><item><title>US Justice Department caught up in AI-powered NemesIIS hacking spree</title><link>https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290</link><pubDate>Thu, 17 Dec 2026 16:34:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5317290</guid><description>Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages</description></item><item><title>Finland sounds alarm over Russian spies targeting Signal users</title><link>https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/</link><pubDate>Thu, 17 Dec 2026 15:09:11 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=92030</guid><description>The alert joins a bevy of them over the last two years about attempts to penetrate messaging apps.
+The post Finland sounds alarm over Russian spies targeting Signal users appeared first on CyberScoop.</description></item><item><title>PHP Releases Patches Fixing New Series of Critical Vulnerabilities</title><link>https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/</link><pubDate>Thu, 17 Dec 2026 15:05:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/</guid><description>A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language</description></item><item><title>Poland&#8217;s Energy Sector Faces Another Cyberattack, One Year After DynoWiper</title><link>https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html</link><pubDate>Thu, 17 Dec 2026 15:01:28 +0000</pubDate><guid isPermaLink="false">https://securityaffairs.com/?p=205799</guid><description>Orlen&#8217;s P&#322;ock refinery is cut off from IT systems and gas trading is halted after a cyberattack. Poland points East. Polish energy group Orlen was hit by a cyberattack on Thursday. The attack forced its P&#322;ock refinery to disconnect from IT systems. The company halted gas trading on Poland&#8217;s power exchange following the cyberattack. Some [&#8230;]</description></item><item><title>DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes</title><link>https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/</link><pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/</guid><description>Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer</description></item><item><title>House votes to extend powerful surveillance law, but faces obstacles in Senate</title><link>https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</link><pubDate>Thu, 17 Dec 2026 14:59:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</guid><description>The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.</description></item><item><title>PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</title><link>https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</link><pubDate>Thu, 17 Dec 2026 20:25:00 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</guid><description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.
+
+Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been...</description></item><item><title>USN-9879-1: Qt vulnerabilities</title><link>https://ubuntu.com/security/notices/USN-9879-1</link><pubDate>Thu, 17 Dec 2026 14:51:54 +0000</pubDate><guid isPermaLink="false">https://ubuntu.com/security/notices/USN-9879-1</guid><description>It was discovered that Qt inefficiently encoded text when serializing XML
+documents. An attacker could possibly use this issue to cause Qt to consume
+excessive resources, leading to a denial of service. (CVE-2025-30348)
+
+It was discovered that Qt did not correctly handle certain text codec
+names, which could lead to an out-of-bounds read. An attacker could
+possibly use this issue to cause a denial of service. (CVE-2026-9499)
+
+It was discovered that Qt did not properly escape the contents of certain
+XML nodes when serializing XML documents. An attacker could possibly use
+this issue to inject ar...</description></item><item><title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title><link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link><pubDate>Thu, 17 Dec 2026 20:19:19 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</guid><description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.
+
+At the heart of the attack lie AI agent skills,...</description></item><item><title>Redis breach exposes customer backups and CI/CD secrets across GitHub repos</title><link>https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html</link><pubDate>Thu, 17 Dec 2026 14:42:10 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html</guid><description>
+
+
+
+
+Redis has disclosed a breach of its development systems in which an attacker took backup data from 26 customer databases and ran secret-stealing workflows in its GitHub repositories.
+The intrusion began in a service the company uses to manage software test results.
+&#8220;To date, we have no confirmed tampering of Redis packages or container images in the distribution logs and Docker Hub activity we reviewed,&#8221; Redis said in a blog post describing the incident.
+According to the post, the attacker retrieved 8.4 MB of backup data from 26 entry-level databases that customers had bought through thir...</description></item><item><title>Redis Development Systems Hacked, Customer Data Exposed</title><link>https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</link><pubDate>Thu, 17 Dec 2026 14:41:17 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=51568</guid><description>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.
+The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek.</description></item><item><title>Ironscales Agentic Shield quarantines emails carrying prompt injection</title><link>https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/</link><pubDate>Thu, 17 Dec 2026 14:39:18 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=394765</guid><description>Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees&#8217; own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees&#8217; email, and attackers have started writing email for them: hidden text a person never sees, telling &#8230; More &#8594;
+The post Ironscales Agentic Shield quarantines emails carrying prompt injection appeared ...</description></item><item><title>USN-9880-1: Qt vulnerabilities</title><link>https://ubuntu.com/security/notices/USN-9880-1</link><pubDate>Thu, 17 Dec 2026 14:30:55 +0000</pubDate><guid isPermaLink="false">https://ubuntu.com/security/notices/USN-9880-1</guid><description>It was discovered that Qt did not correctly handle certain integer
+arithmetic when processing HTTP/2 headers. A remote attacker could possibly
+use this issue to cause a denial of service. This issue only affected
+Ubuntu 22.04 LTS. (CVE-2023-51714)
+
+It was discovered that Qt inefficiently encoded text when serializing XML
+documents. An attacker could possibly use this issue to cause Qt to consume
+excessive resources, leading to a denial of service. This issue only
+affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-30348)
+
+It was discovered that Qt incorrectly handled certain fonts. If a ...</description></item><item><title>Google agrees to $1 billion fine for requiring AI search for children</title><link>https://therecord.media/google-ai-overview-ftc</link><pubDate>Thu, 17 Dec 2026 14:30:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/google-ai-overview-ftc</guid><description>Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.</description></item><item><title>Threat landscape for industrial automation systems. Q3 2026</title><link>https://securelist.com/industrial-threat-report-q3-2026/122383/</link><pubDate>Thu, 17 Dec 2026 14:28:47 +0000</pubDate><guid isPermaLink="false">https://kasperskycontenthub.com/securelist/?p=122383</guid><description>The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.</description></item><item><title>Suspected Chinese hackers use Telegram to target organization in Belarus</title><link>https://therecord.media/belarus-silver-fox-china-malware</link><pubDate>Thu, 17 Dec 2026 14:28:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/belarus-silver-fox-china-malware</guid><description>Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.</description></item><item><title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title><link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link><pubDate>Thu, 17 Dec 2026 19:54:20 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</guid><description>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.
+
+Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.
+
+Ethereum's developers are...</description></item><item><title>FortiWeb bug that makes anyone a firewall admin is under attack</title><link>https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html</link><pubDate>Thu, 17 Dec 2026 14:20:17 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html</guid><description>
+
+
+
+
+Unpatched Fortinet FortiWeb web application firewalls (WAFs) are under active attack, a week after the vendor supplied fixes for a critical path traversal flaw. Attackers have used the bug to create rogue admin accounts, steal sensitive configuration files and, in at least one observed attack, gain access to applications sitting behind the firewall.
+The vulnerability, tracked as CVE-2026-142383, carries a critical CVSS score of 9.8. Fortinet disclosed the flaw and released patches on December 9, but the subsequent attacks and the level of access they allowed suggest organizations can&#8217;t si...</description></item><item><title>Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January</title><link>https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272</link><pubDate>Thu, 17 Dec 2026 15:20:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5317272</guid><description>Redmond's festive sack contains temporary exemptions for up to 50 mailboxes &#8211; but no sympathy for blocked mail</description></item><item><title>Italian luxury fashion houses investigating suspected ransomware attacks</title><link>https://therecord.media/italy-fashion-ransomware-cyberattacks</link><pubDate>Thu, 17 Dec 2026 14:15:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/italy-fashion-ransomware-cyberattacks</guid><description>Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.</description></item><item><title>Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties</title><link>https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/</link><pubDate>Thu, 17 Dec 2026 14:14:07 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=394751</guid><description>A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers&#8217; radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to &#8230; More &#8594;
+The post Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties appeared first ...</description></item><item><title>Rein Security partners with E2B to bring runtime protection to sandboxed AI agents</title><link>https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/</link><pubDate>Thu, 17 Dec 2026 14:00:05 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=394710</guid><description>Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is &#8230; More &#8594;
+The post Rein Security partners with E2B to bring runtime protection to sandboxed AI agents appeared first on Help Net Security....</description></item><item><title>Redis Swaps Signing Key After Attack on Its Build Systems</title><link>https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/</link><pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/</guid><description>Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups</description></item><item><title>KR: Wonju disability center hit by ransomware</title><link>https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/</link><pubDate>Thu, 17 Dec 2026 13:51:32 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=131397</guid><description>Jeong Dong-jin reports: The Wonju Comprehensive Welfare Center for People with Disabilities has begun restoring its computer systems and assessing the damage after its server was infected with ransomware. Although no actual leak of personal information has been confirmed so far, the center has openly informed users of the situation as a precaution. According to......</description></item><item><title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title><link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link><pubDate>Thu, 17 Dec 2026 19:21:19 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</guid><description>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.
+
+Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.
+
+Candiru is an Israeli company that sells...</description></item><item><title>Alberta government hit by cyberattack, personal data accessed: minister</title><link>https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/</link><pubDate>Thu, 17 Dec 2026 13:50:33 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=131395</guid><description>Jennifer Keiller reports: The Alberta government is investigating after a cyberattack hit its information technology systems, Technology and Innovation Minister Nate Glubish posted on X Wednesday. &#8220;We are working to assess the full scope and impact of this incident and are aware that, unfortunately, some personal information of Albertans was accessed,&#8221; the minister wrote. The......</description></item><item><title>OH: City of Moraine investigating claimed cyberattack</title><link>https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/</link><pubDate>Thu, 17 Dec 2026 13:50:29 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=131399</guid><description>Dayton 24/7 reports in Ohio: The City of Moraine says it is investigating a cybersecurity incident and has not yet determined whether sensitive or personal information was accessed. In a statement released Dec. 16, the city said it disconnected affected systems, hired outside cybersecurity specialists and notified the appropriate regulatory authorities after identifying the activity.......</description></item><item><title>UK: Alconbury and Brampton Surgeries statement after data breach</title><link>https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/</link><pubDate>Thu, 17 Dec 2026 13:49:58 +0000</pubDate><guid isPermaLink="false">https://databreaches.net/?p=131402</guid><description>An incorrect attachment to a message on an app has the same impact as when a wrong attachment was sent out in a mass email. Oliver Murphy reports: A doctor&#8217;s surgery in Cambridgeshire has responded after thousands of patients&#8217; details were exposed in a &#8220;data breach&#8221;. Alconbury and Brampton Surgeries confirmed it had been made...</description></item><item><title>Google launches Gemini Titanium, putting enterprise patching under more pressure</title><link>https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html</link><pubDate>Thu, 17 Dec 2026 13:49:19 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html</guid><description>
+
+
+
+
+Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours.
+Five security researchers and research groups tested the model ahead of its release, Google said in a blog post, adding that the findings are undergoing responsible disclosure. It did not identify the affected products or provide individual vulnerability identifiers.
+Titanium is designed to identify complex software vulnerabilities and determine whether attackers could exploit them. It can also generate...</description></item><item><title>Cybersecurity leaders are not alright</title><link>https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/</link><pubDate>Thu, 17 Dec 2026 13:45:00 +0000</pubDate><guid isPermaLink="false">https://techcrunch.com/?p=3199956</guid><description>A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.</description></item><item><title>Germany commandeers Android malware to alert victims to device infections</title><link>https://therecord.media/germany-android-malware-infection</link><pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate><guid isPermaLink="false">https://therecord.media/germany-android-malware-infection</guid><description>Germany&#8217;s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.</description></item><item><title>ARTEX-Like Frameworks Account for Third of Critical Incidents</title><link>https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/</link><pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/</guid><description>ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX</description></item><item><title>Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers</title><link>https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</link><pubDate>Thu, 17 Dec 2026 18:27:41 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</guid><description>Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).
+
+"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar said. "The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval....</description></item><item><title>AI&#8217;s Overlooked Security Threat: Exploitable Software in Devices We Depend On</title><link>https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html</link><pubDate>Thu, 17 Dec 2026 12:47:37 +0000</pubDate><guid isPermaLink="false">https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html</guid><description>
+
+
+
+
+
+AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to safely fix the software controlling the physical world hasn&#8217;t kept pace.
+From the doorbell cameras protecting our homes and the routers connecting our families to the infrastructure delivering electricity, clean water and heat, modern life depends on firmware. For the first time, AI is enabling firmware exploitability research at a global scale &#8211; not simply identifying potential vulnerabilities, but uncovering actionable paths to compromising real-world devices. Finite Sta...</description></item><item><title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title><link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link><pubDate>Thu, 17 Dec 2026 18:10:00 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</guid><description>AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven&#8217;t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&#160;
+
+On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of...</description></item><item><title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title><link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link><pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=51565</guid><description>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.
+The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.</description></item><item><title>Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)</title><link>https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/</link><pubDate>Thu, 17 Dec 2026 12:30:04 +0000</pubDate><guid isPermaLink="false">https://www.helpnetsecurity.com/?p=394726</guid><description>Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. &#8220;This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of &#8230; More &#8594;
+The post Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-13152...</description></item><item><title>Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations</title><link>https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/</link><pubDate>Thu, 17 Dec 2026 12:30:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/</guid><description>Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems</description></item><item><title>MySQL database dump left online for anyone to download</title><link>https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143</link><pubDate>Thu, 17 Dec 2026 13:27:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5317143</guid><description>Don't put your .sql backups in the public web root</description></item><item><title>New Cryptanalytic Results Against ECC</title><link>https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html</link><pubDate>2026-12-17T12:06:30Z</pubDate><guid isPermaLink="false">https://www.schneier.com/?p=73172</guid><description>Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier.
+Thomas Ptacek&#8217;s comments:
+If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a...</description></item><item><title>Crebri Technologies ERP</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25972</guid><description>View CSAF
+Summary
+Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.
+The following versions of Crebri Technologies ERP are affected:
+
+ERP vers:all/* (CVE-2026-147536)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 9.8
+Crebri Technologies
+ERP
+
+
+
+
+
+
+1 Vulnerability
+
+
+
+
+Weak Password Recovery Mechanism for Forgotten Password
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Critical Manufacturing
+Countries/Areas Deployed: Worldwide
+Company Headquarters Location: India
+
+
+Vulnerabilities
+
+CVE-2026-147536
+In all versions of Crebri ERP, an unauthentica...</description></item><item><title>OFFIS DCMTK</title><link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25973</guid><description>View CSAF
+Summary
+Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition.
+The following versions of OFFIS DCMTK are affected:
+
+Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 7.5
+OFFIS DCMTK
+Toolkit
+
+
+
+
+
+
+2 Vulnerabilities
+
+
+
+
+Out-of-bounds Read, Allocation of Resources Without Limits or Throttling
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Healthcare and Public Health
+Countries/Areas Deployed: Worldwide
+Company Headquarters Locatio...</description></item><item><title>Oxford Instruments Imaris Viewer</title><link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25974</guid><description>View CSAF
+Summary
+Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.
+The following versions of Oxford Instruments Imaris Viewer are affected:
+
+Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 7.8
+Oxford Instruments
+Imaris Viewer
+
+
+
+
+
+
+2 Vulnerabilities
+
+
+
+
+Access of Uninitialized Pointer, Out-of-bounds Read
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Healthcare and Public Health
+Countries/Areas Deployed: Worldwide
+Company Headquarters Location: United Kingdom
+
+
+Vulnerabilitie...</description></item><item><title>Tycon Systems TPDIN-SC48-20</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25982</guid><description>View CSAF
+Summary
+Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.
+The following versions of Tycon Systems TPDIN-SC48-20 are affected:
+
+TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 ()
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 10
+Tycon Systems
+TPDIN-SC48-20 V3 (switch board firmware)
+
+
+
+
+
+
+5 Vulnerabilities
+
+
+
+
+Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of H...</description></item><item><title>Tozed Kangwei ZLT X300 5G CPE Router</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25981</guid><description>View CSAF
+Summary
+Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.
+The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected:
+
+ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 8.8
+Tozed Kangwei
+ZLT X300 / X300A 5G CPE Router
+
+
+
+
+
+
+1 Vulnerability
+
+
+
+
+Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Communications, Critical Manufacturing
+Countries/Areas De...</description></item><item><title>Tenda Technology Co. HG15</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25980</guid><description>View CSAF
+Summary
+Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.
+The following versions of Tenda Technology Co. HG15 are affected:
+
+Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 9.8
+Tenda Technology Co.
+Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT
+
+
+
+
+
+
+2 Vulnerabilities
+
+
+
+
+Use of Hard-coded Credentials, Hidden Functionality
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Communications, ...</description></item><item><title>Netis Systems MW5360</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25979</guid><description>View CSAF
+Summary
+Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.
+The following versions of Netis Systems MW5360 are affected:
+
+MW5360 Router &lt;=V1.0.1.7563 (CVE-2026-144285)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 10
+Netis Systems
+MW5360 Router
+
+
+
+
+
+
+1 Vulnerability
+
+
+
+
+Hidden Functionality
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Commercial Facilities, Information Technology
+Countries/Areas Deployed: Worldwide
+Company Headquarters Location: China
+
+
+Vul...</description></item><item><title>Lantronix Inc. EDS5000</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25978</guid><description>View CSAF
+Summary
+Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.
+The following versions of Lantronix Inc. EDS5000 are affected:
+
+EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 7.4
+Lantronix Inc.
+EDS5000 Device Server Firmware
+
+
+
+
+
+
+1 Vulnerability
+
+
+
+
+Improper Link Resolution Before File Access ('Link Following')
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Communications, Critical Manufacturing, Inf...</description></item><item><title>LPD-MAX LPD-503</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25977</guid><description>View CSAF
+Summary
+Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.
+The following versions of LPD-MAX LPD-503 are affected:
+
+LPD-503 vers:all/* (CVE-2026-123793)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 9.8
+LPD-MAX
+LPD-503
+
+
+
+
+
+
+1 Vulnerability
+
+
+
+
+Exposed Dangerous Method or Function
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Critical Manufacturing, Chemical
+Countries/Areas Deployed: Worldwide
+Company Headquarters Location: Australia
+
+
+Vulnerabilities
+
+CVE-2026-123793
+An unauthenticated attack...</description></item><item><title>Inductive Automation Ignition</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25976</guid><description>View CSAF
+Summary
+Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions.
+The following versions of Inductive Automation Ignition are affected:
+
+Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 6.5
+Inductive Automation
+Ignition Gateway
+
+
+
+
+
+
+1 Vulnerability
+
+
+
+
+Incorrect Authorization
+
+
+
+
+Background
+
+Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology
+Countries/Areas Deployed: Worldwide
+Company Headquarters Location: United States
+
+
+Vulnera...</description></item><item><title>DPS Telecom NetGuardian832-G5</title><link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</link><pubDate>Thu, 17 Dec 26 12:00:00 +0000</pubDate><guid isPermaLink="false">/node/25975</guid><description>View CSAF
+Summary
+Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.
+The following versions of DPS Telecom NetGuardian832-G5 are affected:
+
+NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190)
+
+
+
+
+
+CVSS
+Vendor
+Equipment
+
+
+
+
+v3 9.8
+DPS Telecom
+NetGuardian832-G5
+
+
+
+
+
+
+12 Vulnerabiliti...</description></item><item><title>Vibecoding comes to the mercenary spyware business</title><link>https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/</link><pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">https://cyberscoop.com/?p=92018</guid><description>Candiru&#8217;s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile.
+The post Vibecoding comes to the mercenary spyware business appeared first on CyberScoop.</description></item><item><title>A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat</title><link>https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/</link><pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate><guid isPermaLink="false">6b22ad325de394a43ce43496</guid><description>Now-patched vulnerabilities potentially exposed WeChat&#8217;s Android users to a remote attack that new research ties to the spyware firm Candiru.</description></item><item><title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title><link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link><pubDate>Thu, 17 Dec 2026 11:53:15 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=51563</guid><description>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.
+The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek.</description></item><item><title>Hackers net Liverpool FC fans' personal data in Yotpo break-in</title><link>https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253</link><pubDate>Thu, 17 Dec 2026 12:43:00 +0100</pubDate><guid isPermaLink="false">https://www.theregister.com/a/5317253</guid><description>Wimbledon also hit as e-commerce outfit urges customers to rotate API keys</description></item><item><title>Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &amp;#x5b;Guest Diary&amp;#x5d;, (Thu, Dec 17th)</title><link>https://isc.sans.edu/diary/rss/33596</link><pubDate>Thu, 17 Dec 2026 11:41:08 GMT</pubDate><guid isPermaLink="false">https://isc.sans.edu/diary/rss/33596</guid><description>[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program] </description></item><item><title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations</title><link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link><pubDate>Thu, 17 Dec 2026 17:00:39 +0530</pubDate><guid isPermaLink="false">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid><description>Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
+
+The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling...</description></item><item><title>N0n Group Makes Up Quarter of Ransomware Attacks in November</title><link>https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</link><pubDate>Thu, 17 Dec 2026 11:20:00 GMT</pubDate><guid isPermaLink="false">https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</guid><description>NCC Group highlighted N0n&#8217;s extensive investment in AI tooling to help it emerge as the most active ransomware group in November</description></item><item><title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title><link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link><pubDate>Thu, 17 Dec 2026 10:54:33 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=51560</guid><description>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.
+The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek.</description></item><item><title>Code Execution Flaw in Cisco Firewalls Exploited in Attacks</title><link>https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</link><pubDate>Thu, 17 Dec 2026 10:37:49 +0000</pubDate><guid isPermaLink="false">https://www.securityweek.com/?p=51558</guid><description>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.
+The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek.</description></item><item><title>ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability</title><link>http://www.zerodayinitiative.com/advisories/ZDI-26-1269/</link><pubDate>Thu, 17 Dec 2026 00:00:00 -0600</pubDate><guid isPermaLink="false">ZDI-CAN-27993</guid><description>This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121879.</description></item><item><title>What can 2026 tell us about AI security in 2027?</title><link>https://thecyberwire.com/podcasts/ai-security-brief/18/notes</link><pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate><guid isPermaLink="false">https://thecyberwire.com/podcasts/ai-security-brief/18/notes</guid><description>In the season finale of AI Security Brief, co-hosts Johnny Hand and Dustin Childs reflect on a year of AI security headlines, plot twists, and hard truths.</description></item></channel>
 </rss>
