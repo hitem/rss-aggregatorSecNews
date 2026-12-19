@@ -1,15 +1,3 @@
-2026-11-19T18:52:53 https://www.theregister.com/security/2026/11/19/nvidia-adds-possible-hack-to-list-of-very-bad-things-under-investigation/5311153
-2026-11-19T19:21:06 https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt
-2026-11-19T20:03:38 https://www.scworld.com/news/php-releases-18-security-patches-including-7-critical-flaws
-2026-11-19T20:07:34 https://ubuntu.com/security/notices/USN-9176-1
-2026-11-19T21:07:25 https://www.csoonline.com/article/4251012/critical-flaw-in-vmware-vcenter-allows-authentication-bypass-2.html
-2026-11-19T21:12:33 https://www.theregister.com/security/2026/11/19/chase-visa-mastercard-confirm-third-party-cyberattacks-that-may-have-exposed-customers-info/5311175
-2026-11-19T21:19:00 https://therecord.media/lawmakers-launch-new-ai-safety-caucus
-2026-11-19T21:36:46 https://www.cybersecuritydive.com/news/chinese-espionage-zero-day-flaw-vmware-vcenter/875273
-2026-11-19T21:42:31 https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style
-2026-11-19T21:43:09 https://securityaffairs.com/203537/hacking/chaotic-eclipse-releases-fastunlock-a-new-windows-zero-day-vulnerability.html
-2026-11-19T22:00:00 https://www.scworld.com/podcast-segment/15260-mitm-emulated-android-apps-keep-calm-and-carry-on-psw-953
-2026-11-19T22:06:21 https://www.scworld.com/brief/ukrainian-authorities-arrest-four-suspects-in-international-ransomware-operation
 2026-11-19T23:03:24 https://www.helpnetsecurity.com/2026/11/20/android-developer-verification-power-users
 2026-11-20T00:00:00 https://www.veeam.com/kb4976
 2026-11-20T00:06:35 https://www.theregister.com/security/2026/11/20/germ-network-infects-android-but-in-a-good-way/5311186
@@ -4924,3 +4912,4 @@
 2026-12-19T13:11:30 https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks
 2026-12-19T16:15:43 https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack
 2026-12-19T16:39:18 https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html
+2026-12-19T20:38:37 https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says
