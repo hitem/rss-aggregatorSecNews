@@ -1,18 +1,3 @@
-2026-11-20T18:56:50 https://databreaches.net/2026/11/20/bell-canada-says-agentic-hacker-stole-enterprise-customer-data
-2026-11-20T18:57:38 https://www.bitdefender.com/en-us/blog/hotforsecurity/n0n-extortion-leaks-data-jpmorgan-chase-visa-mastercard
-2026-11-20T19:00:00 https://www.cybersecuritydive.com/news/fcc-cyber-trust-mark-internet-of-things-regulation-proposal/875328
-2026-11-20T19:00:37 https://community.citrix.com/techzone-blogs/110_security-updates/netscaler-waf-signatures-update-v189-r1660
-2026-11-20T19:10:15 https://www.scworld.com/news/following-outages-security-industry-focuses-on-availability-and-resilience
-2026-11-20T19:13:32 http://chromereleases.googleblog.com/2026/11/chrome-dev-for-android-update_0498913154.html
-2026-11-20T19:32:00 https://therecord.media/container-store-restores-systems-cyberattack
-2026-11-20T19:54:25 https://cyberscoop.com/signal-blocks-apple-google-ai-screenshots
-2026-11-20T20:25:00 https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation
-2026-11-20T20:42:04 https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466
-2026-11-20T20:58:29 https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now
-2026-11-20T21:27:56 https://www.theregister.com/cyber-crime/2026/11/20/visa-mastercard-theft-included-info-useful-for-phishing-but-not-draining-bank-accounts-say-researchers/5311478
-2026-11-20T21:34:36 https://therecord.media/west-virginia-legislature-cyberattack
-2026-11-20T22:04:12 https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html
-2026-11-20T22:21:12 https://securityaffairs.com/203622/security/cve-2026-23871-whatsapp-bug-helped-scammers-make-messages-look-legitimate.html
 2026-11-20T23:15:26 https://www.scworld.com/brief/cyberpower-power-management-software-exploited-in-network-intrusion
 2026-11-20T23:28:47 https://www.theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486
 2026-11-20T23:50:20 https://databreaches.net/2026/11/20/ransomware-what-we-know-about-the-arrests-of-chaos-affiliates
@@ -4437,6 +4422,7 @@
 2026-12-17T16:53:21 https://www.scworld.com/brief/critical-vulnerability-discovered-in-oracle-database-after-24-years
 2026-12-17T16:53:48 https://www.scworld.com/brief/americanfortress-raises-funding-to-address-quantum-encryption-threats-in-cryptocurrency
 2026-12-17T16:54:17 https://www.scworld.com/brief/witnessai-launches-intent-based-security-model-for-ai-agents
+2026-12-17T17:00:00 https://docs.cpanel.net/release-notes/release-notes
 2026-12-17T17:10:23 https://ubuntu.com/security/notices/USN-9881-1
 2026-12-17T17:11:21 https://www.scworld.com/brief/omega-discloses-data-breach-involving-third-party-component
 2026-12-17T17:11:30 https://www.scworld.com/brief/hostelworld-confirms-data-breach-exposing-guest-booking-information
@@ -4457,6 +4443,7 @@
 2026-12-17T20:32:23 https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494
 2026-12-17T20:47:10 https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him
 2026-12-17T20:49:23 https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html
+2026-12-17T20:53:21 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s
 2026-12-17T21:06:00 https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387
 2026-12-17T21:25:54 https://ubuntu.com/security/notices/USN-9882-1
 2026-12-17T21:30:00 https://thecyberwire.com/podcasts/daily-podcast/2699/notes
@@ -4835,3 +4822,4 @@
 2026-12-20T16:05:02 https://securityaffairs.com/206045/ai/security-affairs-ai-cybersecurity-newsletter-round-13.html
 2026-12-20T16:22:00 https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns
 2026-12-20T16:43:00 https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump
+2026-12-20T20:52:37 https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director
