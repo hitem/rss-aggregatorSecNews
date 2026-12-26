@@ -1,18 +1,3 @@
-2026-11-26T03:48:52 https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html
-2026-11-26T04:20:22 https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html
-2026-11-26T04:26:04 https://ubuntu.com/security/notices/USN-9204-1
-2026-11-26T05:00:06 https://www.helpnetsecurity.com/2026/11/26/incogni-online-privacy-concerns-report
-2026-11-26T05:30:05 https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements
-2026-11-26T06:00:53 https://www.helpnetsecurity.com/2026/11/26/fortinet-holiday-shopping-cyber-threats-report
-2026-11-26T06:05:09 https://securityaffairs.com/204014/hacking/u-s-cisa-adds-hpe-juniper-session-smart-conductor-and-session-smart-router-flaw-to-its-known-exploited-vulnerabilities-catalog.html
-2026-11-26T06:07:23 https://www.helpnetsecurity.com/2026/11/26/proxmox-9-3-adds-production-snapshots-for-san-backed-vms
-2026-11-26T06:30:33 https://www.helpnetsecurity.com/2026/11/26/black-friday-2026-cybersecurity-deals
-2026-11-26T06:44:46 https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html
-2026-11-26T07:02:34 https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html
-2026-11-26T07:08:32 https://ubuntu.com/security/notices/USN-9206-1
-2026-11-26T08:23:06 https://ubuntu.com/security/notices/USN-9207-1
-2026-11-26T08:32:10 https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code
-2026-11-26T08:42:32 https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records
 2026-11-26T09:12:26 https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting
 2026-11-26T09:14:33 https://ubuntu.com/security/notices/USN-9209-1
 2026-11-26T09:30:00 https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162
@@ -4742,3 +4727,6 @@
 2026-12-25T22:01:41 https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
 2026-12-25T22:10:54 https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
 2026-12-25T23:24:29 https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html
+2026-12-26T06:00:00 https://thecyberwire.com/podcasts/research-saturday/428/notes/encore
+2026-12-26T06:46:11 https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+2026-12-26T07:40:51 https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html
