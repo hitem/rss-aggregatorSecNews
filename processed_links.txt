@@ -1,9 +1,3 @@
-2026-11-25T21:06:55 https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html
-2026-11-25T21:14:58 https://ubuntu.com/security/notices/USN-9198-1
-2026-11-25T21:18:00 https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool
-2026-11-25T22:41:37 https://ubuntu.com/security/notices/USN-9203-1
-2026-11-26T00:00:00 https://therecord.media/britain-delays-national-cyber-action-plan-again
-2026-11-26T00:10:12 https://grahamcluley.com/smashing-security-podcast-494
 2026-11-26T03:48:52 https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html
 2026-11-26T04:20:22 https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html
 2026-11-26T04:26:04 https://ubuntu.com/security/notices/USN-9204-1
@@ -4745,3 +4739,6 @@
 2026-12-25T17:35:40 https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html
 2026-12-25T18:28:52 https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
 2026-12-25T19:02:42 https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html
+2026-12-25T22:01:41 https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html
+2026-12-25T22:10:54 https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
+2026-12-25T23:24:29 https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html
