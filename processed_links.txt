@@ -4786,3 +4786,13 @@
 2026-12-28T22:49:56 https://www.scworld.com/brief/supply-chain-attack-targets-adalflow-python-library
 2026-12-28T22:50:42 https://www.scworld.com/brief/anthropic-removes-hidden-scanner-from-claude-desktop-app
 2026-12-28T22:54:11 https://www.scworld.com/brief/cryraster-malware-campaign-exploits-npm-packages-to-distribute-remote-access-trojan
+2026-12-28T22:55:11 https://www.scworld.com/brief/nukerat-command-and-control-framework-exploited-in-cyberattacks
+2026-12-28T22:56:29 https://www.scworld.com/brief/popular-torrent-site-eztv-compromised-to-distribute-malware
+2026-12-28T23:53:00 https://community.citrix.com/techzone-blogs/110_security-updates/netscaler-waf-signatures-update-v192-r1676
+2026-12-29T03:01:25 https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html
+2026-12-29T03:17:05 https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
+2026-12-29T03:18:00 https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html
+2026-12-29T03:36:54 https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html
+2026-12-29T03:48:40 https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html
+2026-12-29T04:07:44 https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+2026-12-29T04:18:04 https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
